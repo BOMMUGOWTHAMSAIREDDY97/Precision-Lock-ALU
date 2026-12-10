@@ -1,0 +1,2 @@
+import pya
+exec(open(r"""/home/bommugowthamsaireddy/Precision_Lock_ALU/physical_design/verification/lvs/check_top_labels.py""").read())

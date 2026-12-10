@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 
 module precision_transition_profiler (
     input wire clk,
@@ -20,24 +21,22 @@ module precision_transition_profiler (
     wire [22:0] scaled_count_8;
     wire [22:0] scaled_count_16;
     wire [22:0] extended_total;
+    /* verilator lint_off UNUSEDSIGNAL */
+    wire [22:0] quotient_8bit;
+    wire [22:0] quotient_16bit;
+    /* verilator lint_on UNUSEDSIGNAL */
 
     // Scale counters by 100 for percentage calculation.
     assign scaled_count_8  = {7'd0, count_8bit} * 23'd100;
     assign scaled_count_16 = {7'd0, count_16bit} * 23'd100;
     assign extended_total  = {7'd0, total_count};
+    assign quotient_8bit   = (total_count != 16'd0) ? (scaled_count_8  / extended_total) : 23'd0;
+    assign quotient_16bit  = (total_count != 16'd0) ? (scaled_count_16 / extended_total) : 23'd0;
 
     // Calculate integer percentages.
     always @(*) begin
-        percentage_8bit  = 7'd0;
-        percentage_16bit = 7'd0;
-
-        if (total_count != 0) begin
-            percentage_8bit =
-                scaled_count_8 / extended_total;
-
-            percentage_16bit =
-                scaled_count_16 / extended_total;
-        end
+        percentage_8bit  = quotient_8bit[6:0];
+        percentage_16bit = quotient_16bit[6:0];
     end
 
     // Collect operation statistics.

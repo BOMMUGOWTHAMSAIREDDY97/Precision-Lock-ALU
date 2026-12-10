@@ -1,0 +1,2566 @@
+* Extracted by KLayout on : 21/11/2026 18:05
+
+.SUBCKT precision_lock_system_opt synth_1 synth_2 synth_3 synth_4 synth_5
++ synth_6 synth_7 synth_8 synth_9 synth_10 synth_11 synth_12 synth_13 synth_14
++ synth_15 synth_16 synth_17 synth_18 synth_19 synth_20 synth_21 synth_22
++ synth_23 synth_24 synth_25 synth_26 VSS VDD synth_27 synth_28 synth_29
++ synth_30 synth_31 synth_32 synth_33 synth_34 synth_35 synth_36 synth_37
++ synth_38 synth_39 synth_40 synth_41 synth_42 synth_43 synth_44 synth_45
++ synth_46 synth_47 synth_48 synth_49 synth_50 synth_51 synth_52 synth_53
++ synth_54 synth_55 synth_56 synth_57 synth_58 synth_59 synth_60 synth_61
++ synth_62 synth_63 synth_64 synth_65 synth_66 synth_67 synth_68 synth_69
++ synth_70 synth_71 synth_72 synth_73 synth_74 synth_75 synth_76 synth_77
++ synth_78 synth_79 synth_80 synth_81 synth_82 synth_83 synth_84 synth_85
++ synth_86 synth_87 synth_88 synth_89 synth_90 synth_91 synth_92 synth_93
++ synth_94 synth_95 synth_96 synth_97 synth_98 synth_99 synth_100 synth_101
++ synth_102 synth_103 synth_104 synth_105 synth_106 synth_107 synth_108
++ synth_109 synth_110 synth_111 synth_112 synth_113 synth_114 synth_115
++ synth_116 synth_117 synth_118 synth_119 synth_120 synth_121 synth_122
++ synth_123 synth_124 synth_125 synth_126 synth_127 synth_128 synth_129
++ synth_130 synth_131 synth_132 synth_133 synth_134 synth_135 synth_136
++ synth_137 synth_138 synth_139 synth_140 synth_141 synth_142 synth_143
++ synth_144 synth_145 synth_146 synth_147 synth_148 synth_149 synth_150
++ synth_151 synth_152 synth_153 synth_154 synth_155 operand_a[12] synth_156
++ synth_157 synth_158 synth_159 synth_160 synth_161 synth_162 synth_163
++ synth_164 synth_165 synth_166 synth_167 synth_168 synth_169 synth_170
++ synth_171 synth_172 synth_173 synth_174 synth_175 synth_176 synth_177
++ synth_178 synth_179 synth_180 synth_181 synth_182 synth_183 synth_184
++ synth_185 synth_186 synth_187 synth_188 synth_189 synth_190 synth_191
++ synth_192 operand_a[13] synth_193 synth_194 synth_195 synth_196 synth_197
++ synth_198 synth_199 synth_200 synth_201 synth_202 synth_203 synth_204
++ synth_205 synth_206 synth_207 synth_208 synth_209 synth_210 synth_211
++ operand_a[14] operand_b[14] synth_212 synth_213 synth_214 synth_215 synth_216
++ synth_217 synth_218 synth_219 synth_220 synth_221 synth_222 synth_223
++ synth_224 synth_225 synth_226 synth_227 synth_228 synth_229 synth_230
++ synth_231 synth_232 synth_233 synth_234 synth_235 synth_236 synth_237
++ synth_238 synth_239 synth_240 synth_241 synth_242 synth_243 synth_244
++ synth_245 synth_246 synth_247 synth_248 synth_249 synth_250 synth_251
++ synth_252 synth_253 synth_254 synth_255 synth_256 synth_257 synth_258
++ synth_259 synth_260 synth_261 synth_262 synth_263 synth_264 synth_265
++ synth_266 synth_267 synth_268 synth_269 synth_270 synth_271 synth_272
++ synth_273 synth_274 synth_275 synth_276 synth_277 synth_278 synth_279
++ synth_280 synth_281 synth_282 synth_283 synth_284 synth_285 synth_286
++ synth_287 operand_b[13] synth_288 synth_289 synth_290 synth_291 synth_292
++ synth_293 synth_294 synth_295 synth_296 synth_297 synth_298 synth_299
++ synth_300 synth_301 synth_302 synth_303 synth_304 synth_305 synth_306
++ operand_b[12] synth_307 synth_308 synth_309 synth_310 synth_311 synth_312
++ synth_313 synth_314 synth_315 synth_316 synth_317 synth_318 synth_319
++ synth_320 synth_321 synth_322 synth_323 synth_324 synth_325 synth_326
++ synth_327 synth_328 synth_329 synth_330 synth_331 synth_332 synth_333
++ synth_334 synth_335 synth_336 synth_337 synth_338 synth_339 synth_340
++ synth_341 synth_342 synth_343 synth_344 synth_345 synth_346 synth_347
++ synth_348 synth_349 synth_350 synth_351 synth_352 synth_353 synth_354
++ synth_355 synth_356 synth_357 synth_358 synth_359 synth_360 synth_361
++ synth_362 synth_363 synth_364 synth_365 synth_366 synth_367 synth_368
++ synth_369 synth_370 synth_371 synth_372 synth_373 synth_374 synth_375
++ synth_376 synth_377 synth_378 synth_379 synth_380 synth_381 result[15]
++ synth_382 synth_383 synth_384 synth_385 synth_386 synth_387 synth_388
++ synth_389 precision_8_candidate synth_390 synth_391 synth_392 synth_393
++ synth_394 synth_395 synth_396 synth_397 synth_398 synth_399 synth_400
++ synth_401 synth_402 result[12] synth_403 synth_404 synth_405 synth_406
++ synth_407 synth_408 synth_409 synth_410 synth_411 result[14] synth_412
++ synth_413 synth_414 synth_415 synth_416 synth_417 synth_418 synth_419
++ synth_420 synth_421 synth_422 synth_423 synth_424 synth_425
++ transition_count[5] synth_426 synth_427 synth_428 synth_429 synth_430
++ synth_431 synth_432 transition_count[4] synth_433 synth_434 synth_435
++ count_16bit[7] synth_436 transition_count[8] transition_count[3] synth_437
++ synth_438 synth_439 transition_count[9] synth_440 synth_441 synth_442
++ synth_443 synth_444 synth_445 synth_446 transition_count[10] synth_447
++ synth_448 synth_449 synth_450 synth_451 synth_452 synth_453 synth_454
++ synth_455 synth_456 synth_457 synth_458 synth_459 synth_460 synth_461
++ synth_462 synth_463 synth_464 count_16bit[6] synth_465 synth_466 synth_467
++ synth_468 synth_469 transition_count[7] synth_470 synth_471 synth_472
++ synth_473 synth_474 synth_475 synth_476 synth_477 synth_478 synth_479
++ synth_480 synth_481 synth_482 transition_count[6] synth_483 synth_484
++ synth_485 synth_486 synth_487 synth_488 synth_489 synth_490 synth_491
++ synth_492 synth_493 synth_494 synth_495 count_16bit[5] synth_496 synth_497
++ synth_498 synth_499 synth_500 synth_501 synth_502 synth_503 synth_504
++ synth_505 synth_506 synth_507 synth_508 synth_509 synth_510 synth_511
++ synth_512 synth_513 synth_514 synth_515 synth_516 synth_517 synth_518
++ synth_519 synth_520 synth_521 synth_522 synth_523 synth_524 synth_525
++ transition_count[11] synth_526 synth_527 synth_528 synth_529 synth_530
++ synth_531 synth_532 synth_533 synth_534 synth_535 synth_536 synth_537
++ synth_538 synth_539 synth_540 synth_541 synth_542 synth_543 synth_544
++ synth_545 synth_546 synth_547 transition_count[15] transition_count[12]
++ synth_548 synth_549 synth_550 synth_551 synth_552 synth_553 synth_554
++ synth_555 synth_556 synth_557 synth_558 transition_count[2] synth_559
++ synth_560 synth_561 synth_562 transition_count[13] transition_count[14]
++ synth_563 synth_564 synth_565 synth_566 synth_567 synth_568 synth_569
++ synth_570 synth_571 synth_572 synth_573 synth_574 synth_575
++ transition_count[1] synth_576 synth_577 synth_578 synth_579 synth_580
++ synth_581 synth_582 synth_583 synth_584 synth_585 synth_586
++ transition_count[0] synth_587 synth_588 synth_589 synth_590 synth_591
++ synth_592 synth_593 synth_594 synth_595 synth_596 synth_597 synth_598
++ synth_599 synth_600 total_count[14] synth_601 synth_602 synth_603 synth_604
++ synth_605 synth_606 synth_607 synth_608 synth_609 synth_610 synth_611
++ synth_612 synth_613 synth_614 synth_615 synth_616 synth_617 synth_618
++ synth_619 synth_620 synth_621 synth_622 synth_623 synth_624 synth_625
++ synth_626 synth_627 synth_628 synth_629 synth_630 synth_631 synth_632
++ synth_633 synth_634 synth_635 synth_636 synth_637 synth_638 synth_639
++ total_count[12] total_count[11] synth_640 synth_641 synth_642 synth_643
++ synth_644 synth_645 synth_646 synth_647 synth_648 synth_649 synth_650
++ synth_651 synth_652 synth_653 synth_654 synth_655 synth_656 synth_657
++ synth_658 synth_659 synth_660 synth_661 synth_662 synth_663 synth_664
++ synth_665 synth_666 synth_667 synth_668 synth_669 synth_670 synth_671
++ synth_672 synth_673 synth_674 synth_675 synth_676 synth_677 synth_678
++ synth_679 synth_680 synth_681 synth_682 synth_683 synth_684 synth_685
++ synth_686 synth_687 synth_688 synth_689 synth_690 synth_691 synth_692
++ synth_693 synth_694 synth_695 synth_696 synth_697 synth_698 synth_699
++ synth_700 synth_701 synth_702 synth_703 synth_704 synth_705 synth_706
++ synth_707 synth_708 synth_709 synth_710 synth_711 synth_712 synth_713
++ synth_714 synth_715 synth_716 synth_717 synth_718 synth_719 synth_720
++ synth_721 synth_722 synth_723 synth_724 synth_725 synth_726 synth_727
++ synth_728 synth_729 synth_730 synth_731 synth_732 synth_733 synth_734
++ synth_735 synth_736 synth_737 synth_738 VNB synth_1253 synth_1254 synth_1255
++ synth_1256 synth_1257 synth_1258 synth_1259 synth_1260 synth_1261 synth_1262
++ synth_1263 synth_1264 synth_1265 synth_1266 synth_1267 synth_1268 synth_1269
++ synth_1270 synth_1271 synth_1272 synth_1273 synth_1274 synth_1275 synth_1276
++ synth_1277 synth_1385 synth_1386 synth_1387 synth_1388 synth_1389 synth_1390
++ synth_1391 synth_1392 synth_1393 synth_1394
+X$3 VDD synth_1 VSS VDD synth_36 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$6 VDD synth_2 VSS VDD synth_28 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$9 VDD synth_3 VSS VDD synth_37 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$12 VDD synth_4 VSS VDD synth_46 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$15 VDD synth_5 VSS VDD synth_31 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$17 VDD synth_6 VSS VDD synth_32 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$21 VDD synth_51 VSS VDD synth_7 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$24 VDD synth_8 VSS VDD synth_33 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$27 VDD synth_9 VSS VDD synth_171 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$30 VDD synth_53 VSS VDD synth_10 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$32 VDD synth_11 VSS VDD synth_35 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$36 VDD synth_52 VSS VDD synth_12 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$38 VDD synth_13 VSS VDD synth_58 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$42 VDD synth_96 VSS VDD synth_14 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$45 VDD synth_15 VSS VDD synth_34 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$48 VDD synth_16 VSS VDD synth_41 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$52 VDD synth_334 VSS VDD synth_17 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$56 VDD synth_49 VSS VDD synth_18 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$58 VDD synth_19 VSS VDD synth_81 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$62 VDD synth_20 VSS VDD synth_50 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$65 VDD synth_21 VSS VDD synth_69 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$68 VDD synth_22 VSS VDD synth_48 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$71 VDD synth_23 VSS VDD synth_59 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$74 VDD synth_24 VSS VDD synth_40 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$77 VDD synth_25 VSS VDD synth_29 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$80 VDD synth_26 VSS VDD synth_27 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$97 VDD synth_369 VSS VDD synth_358 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$100 VSS synth_382 synth_1387 synth_359 VDD synth_358 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$102 VDD synth_361 synth_167 synth_380 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$104 VDD synth_184 synth_167 VDD synth_399 VSS VNB sky130_fd_sc_hd__xor2_1
+X$105 VDD synth_339 synth_363 synth_355 synth_376 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$112 VDD synth_121 synth_139 synth_377 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$113 VDD synth_121 synth_139 synth_389 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$118 VDD synth_187 VDD VSS synth_384 VNB sky130_fd_sc_hd__inv_1
+X$119 VDD synth_187 synth_370 synth_109 synth_371 synth_343 VDD VSS VNB
++ sky130_fd_sc_hd__a31o_1
+X$122 VDD synth_372 synth_187 synth_371 VDD VSS synth_321 VNB
++ sky130_fd_sc_hd__o21bai_1
+X$125 VDD synth_372 synth_343 synth_344 synth_338 synth_383 VSS VDD VNB
++ sky130_fd_sc_hd__o22a_1
+X$139 VDD synth_373 synth_378 synth_374 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$140 VDD synth_342 synth_338 synth_345 VSS VDD synth_392 VNB
++ sky130_fd_sc_hd__a21boi_0
+X$141 VDD synth_344 synth_362 synth_375 VDD synth_381 VSS VNB
++ sky130_fd_sc_hd__o21ai_0
+X$142 VDD synth_343 synth_348 synth_321 VSS VDD synth_375 VNB
++ sky130_fd_sc_hd__a21o_1
+X$143 VDD synth_381 VSS VDD result[15] VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$148 VDD synth_374 VSS VDD result[12] VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$149 VDD synth_386 VSS VDD synth_368 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$152 VDD synth_387 VSS VDD synth_385 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$158 VDD synth_33 synth_380 synth_386 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$161 VDD synth_33 synth_388 synth_387 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$164 VDD synth_177 synth_351 synth_171 synth_388 VDD VSS VNB
++ sky130_fd_sc_hd__mux2i_1
+X$174 VSS synth_1269 synth_433 synth_384 VDD synth_109 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$175 VDD synth_396 synth_389 synth_187 synth_420 VDD VSS VNB
++ sky130_fd_sc_hd__or3_1
+X$176 VDD synth_395 synth_396 synth_389 synth_370 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$179 VDD synth_171 synth_33 synth_372 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$189 VSS synth_413 synth_393 synth_394 synth_403 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$197 VDD synth_344 synth_392 synth_360 VDD synth_391 VSS VNB
++ sky130_fd_sc_hd__o21ai_0
+X$201 VDD synth_135 VDD VSS synth_390 VNB sky130_fd_sc_hd__inv_1
+X$203 VDD synth_390 VSS VDD precision_8_candidate VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$215 VDD synth_398 VSS VDD synth_397 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$218 VDD synth_405 VSS VDD synth_379 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$219 VDD synth_171 synth_339 synth_412 synth_33 VSS synth_398 VDD VNB
++ sky130_fd_sc_hd__a211oi_1
+X$220 VDD synth_171 synth_363 synth_418 synth_33 VSS synth_405 VDD VNB
++ sky130_fd_sc_hd__a211oi_1
+X$221 VDD synth_399 synth_382 synth_406 synth_400 VSS VDD VNB
++ sky130_fd_sc_hd__nor3b_1
+X$222 VDD synth_406 synth_399 synth_382 synth_401 VSS VDD VNB
++ sky130_fd_sc_hd__nand3b_1
+X$225 VDD synth_177 synth_223 synth_400 synth_396 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$228 VSS synth_415 synth_177 synth_223 synth_135 synth_401 VDD VDD VNB
++ sky130_fd_sc_hd__nor4_2
+X$232 VDD synth_408 synth_187 synth_415 synth_377 synth_407 VDD synth_416 VSS
++ VNB sky130_fd_sc_hd__a41oi_1
+X$233 VSS synth_1259 synth_402 synth_384 VDD synth_109 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$234 VSS synth_404 synth_395 synth_396 synth_389 synth_408 synth_402 VDD VDD
++ VNB sky130_fd_sc_hd__o311a_1
+X$245 VDD synth_427 synth_419 synth_403 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$246 VDD synth_428 synth_409 VDD synth_417 VSS VNB sky130_fd_sc_hd__xor2_1
+X$251 VDD synth_410 synth_393 synth_409 VSS VDD synth_446 VNB
++ sky130_fd_sc_hd__and3_1
+X$253 VSS synth_413 synth_410 synth_411 synth_414 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$257 VDD synth_391 VSS VDD result[14] VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$268 VDD synth_171 synth_382 synth_412 VSS VDD VNB sky130_fd_sc_hd__nor2b_1
+X$271 VDD synth_406 synth_171 synth_418 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$280 VDD synth_421 synth_135 synth_407 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$281 VSS synth_1270 synth_421 synth_384 VDD synth_408 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$282 VDD synth_416 synth_404 synth_420 synth_426 VDD synth_371 VSS VNB
++ sky130_fd_sc_hd__a211o_1
+X$283 VDD synth_402 synth_408 synth_426 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$294 VDD synth_393 synth_430 synth_423 synth_422 synth_419 VDD VSS VNB
++ sky130_fd_sc_hd__or4_1
+X$295 VSS synth_413 synth_409 synth_394 synth_417 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$296 VDD synth_393 synth_409 synth_424 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$297 VSS synth_429 synth_424 synth_430 synth_423 synth_422 VDD VDD VNB
++ sky130_fd_sc_hd__nor4_2
+X$298 VDD synth_429 synth_410 VDD synth_414 VSS VNB sky130_fd_sc_hd__xor2_1
+X$306 VDD synth_410 VSS VDD transition_count[5] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$307 VDD synth_409 VSS VDD transition_count[4] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$316 VDD synth_136 VSS VDD synth_137 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$318 VSS synth_1260 synth_106 synth_123 VDD synth_137 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$320 VSS synth_139 synth_90 synth_138 synth_124 synth_63 VDD VDD VNB
++ sky130_fd_sc_hd__a211oi_2
+X$323 VDD synth_106 synth_149 synth_98 VSS VDD VNB sky130_fd_sc_hd__nor2b_1
+X$325 VDD synth_125 synth_106 synth_99 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$327 VDD synth_43 VDD VSS synth_126 VNB sky130_fd_sc_hd__inv_1
+X$330 VDD synth_100 synth_55 synth_38 synth_126 synth_106 VSS VDD synth_120 VNB
++ sky130_fd_sc_hd__a2111oi_0
+X$334 VSS synth_144 synth_107 synth_46 VDD synth_47 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$336 VDD synth_73 synth_55 synth_108 synth_100 VSS synth_128 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$337 VDD synth_129 synth_87 synth_128 VSS VDD synth_109 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$338 VDD synth_108 synth_73 synth_88 VSS VDD synth_129 VNB
++ sky130_fd_sc_hd__a21o_1
+X$343 VDD synth_108 synth_110 synth_147 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$344 VDD synth_73 synth_147 synth_179 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$345 VDD synth_164 synth_110 synth_108 synth_132 synth_111 VSS synth_114 VDD
++ VNB sky130_fd_sc_hd__o41ai_1
+X$346 VDD synth_132 synth_111 synth_131 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$347 VDD synth_112 synth_133 synth_113 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$349 VDD synth_111 VDD VSS synth_133 VNB sky130_fd_sc_hd__inv_1
+X$350 VDD synth_119 synth_133 synth_112 VSS VDD synth_152 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$352 VDD synth_50 VDD VSS synth_146 VNB sky130_fd_sc_hd__inv_1
+X$353 VDD synth_119 synth_114 synth_145 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$355 VDD synth_115 synth_114 synth_119 synth_95 synth_104 VSS synth_143 VDD
++ VNB sky130_fd_sc_hd__o41ai_1
+X$357 VDD synth_95 synth_134 synth_141 synth_140 VSS synth_115 VDD VNB
++ sky130_fd_sc_hd__a2bb2oi_1
+X$358 VDD synth_95 synth_104 synth_134 VSS VDD synth_162 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$364 VDD synth_76 VDD VSS synth_135 VNB sky130_fd_sc_hd__buf_4
+X$374 VDD synth_166 VSS VDD synth_123 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$377 VDD synth_137 VDD VSS synth_156 VNB sky130_fd_sc_hd__inv_1
+X$378 VSS synth_149 synth_142 synth_123 VDD synth_156 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$379 VDD synth_125 synth_148 synth_158 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$384 VDD synth_149 synth_62 synth_168 synth_183 synth_158 VSS VDD synth_138
++ VNB sky130_fd_sc_hd__a2111oi_0
+X$388 VDD synth_160 synth_43 synth_177 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$389 VDD synth_185 synth_126 synth_125 synth_161 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$390 VDD synth_120 synth_161 synth_150 synth_101 VSS VDD synth_127 VNB
++ sky130_fd_sc_hd__a31oi_1
+X$401 VDD synth_73 synth_170 synth_127 VSS VDD synth_151 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$402 VDD synth_108 VDD VSS synth_170 VNB sky130_fd_sc_hd__inv_1
+X$408 VDD synth_130 synth_132 synth_151 VDD VSS synth_112 VNB
++ sky130_fd_sc_hd__o21bai_1
+X$409 VDD synth_73 synth_131 synth_133 synth_130 VDD synth_164 VSS VNB
++ sky130_fd_sc_hd__a22oi_1
+X$410 VSS synth_1276 synth_130 synth_41 VDD synth_34 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$414 VDD synth_34 VDD VSS synth_165 VNB sky130_fd_sc_hd__inv_1
+X$417 VSS synth_111 synth_1390 synth_81 VDD synth_146 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$418 VDD synth_145 synth_141 VDD synth_163 VSS VNB sky130_fd_sc_hd__xor2_1
+X$419 VSS synth_141 synth_1392 synth_69 VDD synth_118 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$420 VDD synth_141 synth_152 synth_178 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$421 VDD synth_141 synth_153 synth_152 synth_162 VDD VSS synth_154 VNB
++ sky130_fd_sc_hd__o31ai_1
+X$422 VDD synth_153 VDD VSS synth_134 VNB sky130_fd_sc_hd__inv_1
+X$431 VSS synth_157 synth_159 synth_89 VDD synth_60 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$432 VDD synth_155 VDD VSS synth_60 VNB sky130_fd_sc_hd__inv_1
+X$433 VSS synth_1267 synth_175 synth_89 VDD synth_155 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$434 VDD synth_157 VDD VSS synth_174 VNB sky130_fd_sc_hd__inv_1
+X$435 VDD operand_a[12] VSS VDD synth_82 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$437 VDD synth_181 VSS VDD synth_173 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$439 VSS synth_1253 synth_125 synth_182 VDD synth_173 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$441 VDD synth_125 synth_167 synth_168 VSS VDD VNB sky130_fd_sc_hd__nor2b_1
+X$442 VDD synth_168 synth_149 synth_183 synth_158 VDD synth_124 VSS VNB
++ sky130_fd_sc_hd__a211o_1
+X$443 VSS synth_150 synth_194 synth_43 synth_167 synth_149 synth_183 VDD VDD
++ VNB sky130_fd_sc_hd__a2111o_1
+X$451 VDD synth_169 synth_198 synth_144 synth_199 VSS VDD VNB
++ sky130_fd_sc_hd__nor3b_1
+X$454 VDD synth_127 synth_108 synth_187 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$457 VDD synth_189 synth_171 synth_33 synth_180 VSS synth_51 VDD VNB
++ sky130_fd_sc_hd__a211oi_1
+X$458 VDD synth_171 synth_187 synth_180 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$462 VDD synth_179 synth_132 synth_202 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$464 VSS synth_132 synth_1386 synth_41 VDD synth_165 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$470 VDD synth_172 synth_153 synth_200 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$472 VDD synth_104 synth_178 synth_172 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$474 VSS synth_153 synth_1385 synth_59 VDD synth_117 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$478 VSS synth_176 synth_1388 synth_82 VDD synth_75 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$479 VDD synth_157 synth_176 synth_143 synth_197 VDD VSS synth_232 VNB
++ sky130_fd_sc_hd__o31ai_1
+X$482 VDD synth_196 synth_192 synth_195 VDD synth_193 VSS VNB
++ sky130_fd_sc_hd__o21ai_0
+X$483 VDD operand_a[13] VSS VDD synth_89 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$486 VDD operand_a[14] VSS VDD synth_105 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$489 VDD synth_203 VSS VDD synth_182 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$491 VDD synth_173 VDD VSS synth_212 VNB sky130_fd_sc_hd__inv_1
+X$492 VSS synth_167 synth_213 synth_182 VDD synth_212 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$497 VDD synth_168 synth_183 synth_158 VSS VDD synth_243 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$498 VDD synth_148 VDD VSS synth_194 VNB sky130_fd_sc_hd__inv_1
+X$501 VDD synth_184 synth_167 synth_84 VSS VDD VNB sky130_fd_sc_hd__nand2b_1
+X$504 VDD synth_149 VDD VSS synth_185 VNB sky130_fd_sc_hd__inv_1
+X$507 VDD synth_144 synth_198 synth_201 VSS VDD VNB sky130_fd_sc_hd__nor2b_1
+X$508 VDD synth_169 synth_186 synth_201 synth_142 synth_199 VDD VSS synth_205
++ VNB sky130_fd_sc_hd__a221oi_1
+X$509 VDD synth_144 VDD VSS synth_186 VNB sky130_fd_sc_hd__inv_1
+X$516 VDD synth_216 synth_170 synth_188 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$517 VDD synth_188 VDD VSS synth_189 VNB sky130_fd_sc_hd__inv_1
+X$531 VSS synth_221 synth_208 synth_69 VDD synth_118 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$536 VDD synth_143 synth_176 synth_218 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$541 VDD synth_176 VDD VSS synth_190 VNB sky130_fd_sc_hd__inv_1
+X$543 VDD synth_211 synth_190 synth_154 VSS VDD synth_217 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$544 VDD synth_191 synth_154 synth_193 synth_190 synth_214 VDD synth_215 VSS
++ VNB sky130_fd_sc_hd__a311oi_1
+X$545 VDD synth_211 synth_191 synth_195 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$546 VDD synth_175 synth_174 synth_211 VSS VDD synth_197 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$547 VDD synth_175 VDD VSS synth_192 VNB sky130_fd_sc_hd__inv_1
+X$558 VDD synth_298 VSS VDD synth_256 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$562 VDD synth_256 VDD VSS synth_271 VNB sky130_fd_sc_hd__inv_1
+X$564 VSS synth_184 synth_272 synth_406 synth_230 synth_256 VDD VDD VNB
++ sky130_fd_sc_hd__fa_1
+X$566 VDD synth_33 synth_257 synth_251 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$567 VDD synth_258 synth_185 synth_257 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$568 VDD synth_274 synth_171 synth_259 VSS VDD synth_258 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$569 VDD synth_260 synth_234 synth_244 VSS VDD synth_259 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$571 VDD synth_213 synth_142 synth_288 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$575 VDD synth_198 VDD VSS synth_279 VNB sky130_fd_sc_hd__inv_1
+X$580 VDD synth_289 synth_169 synth_39 synth_107 VSS synth_290 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$582 VDD synth_282 synth_290 synth_262 synth_261 VSS synth_245 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$584 VDD synth_108 synth_262 synth_70 VDD synth_246 VSS VNB
++ sky130_fd_sc_hd__o21a_1
+X$586 VDD synth_122 synth_70 synth_262 synth_263 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$587 VDD synth_122 synth_263 synth_108 synth_265 VDD VSS VNB
++ sky130_fd_sc_hd__mux2i_1
+X$588 VDD synth_265 VDD VSS synth_293 VNB sky130_fd_sc_hd__inv_1
+X$590 VSS synth_1254 synth_315 synth_189 VDD synth_265 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$593 VDD synth_122 synth_246 synth_266 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$594 VDD synth_266 synth_241 synth_294 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$596 VDD synth_295 synth_239 synth_296 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$598 VDD synth_297 synth_221 VDD synth_278 VSS VNB sky130_fd_sc_hd__xor2_1
+X$600 VDD synth_276 synth_283 synth_284 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$601 VDD synth_236 synth_276 synth_283 VSS VDD synth_285 VNB
++ sky130_fd_sc_hd__a21boi_0
+X$604 VDD synth_236 synth_284 synth_310 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$606 VDD synth_229 synth_285 synth_235 VDD synth_292 VSS VNB
++ sky130_fd_sc_hd__o21ai_0
+X$608 VDD synth_233 synth_159 synth_284 synth_291 VDD synth_267 VSS VNB
++ sky130_fd_sc_hd__a211o_1
+X$610 VDD synth_235 synth_209 synth_250 VSS VDD synth_286 VNB
++ sky130_fd_sc_hd__a21o_1
+X$612 VDD synth_159 synth_157 synth_286 VSS VDD synth_275 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$614 VDD synth_268 synth_287 synth_267 VSS VDD synth_273 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$615 VSS synth_287 synth_268 synth_105 VDD synth_269 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$616 VDD synth_270 VDD VSS synth_75 VNB sky130_fd_sc_hd__inv_1
+X$618 VDD operand_b[13] VSS VDD synth_155 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$621 VDD operand_b[12] VSS VDD synth_270 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$622 VDD synth_299 VSS VDD synth_318 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$623 VDD synth_251 VSS VDD synth_325 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$625 VSS synth_1277 synth_148 synth_230 VDD synth_256 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$630 VDD synth_307 synth_300 synth_234 VSS VDD VNB sky130_fd_sc_hd__nand2b_1
+X$631 VSS synth_307 synth_301 synth_230 VDD synth_271 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$633 VDD synth_213 synth_301 synth_244 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$635 VDD synth_259 synth_185 synth_308 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$637 VDD synth_277 synth_309 synth_288 VSS VDD synth_330 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$638 VDD synth_288 synth_309 synth_279 synth_277 VSS synth_289 VDD VNB
++ sky130_fd_sc_hd__a211oi_1
+X$641 VDD synth_302 synth_171 synth_33 synth_337 VSS synth_299 VDD VNB
++ sky130_fd_sc_hd__a211oi_1
+X$642 VDD synth_240 synth_289 synth_225 VDD VSS synth_262 VNB
++ sky130_fd_sc_hd__o21ba_2
+X$647 VDD synth_262 synth_290 synth_261 synth_302 VDD VSS VNB
++ sky130_fd_sc_hd__or3_1
+X$648 VDD synth_302 synth_282 synth_188 synth_313 synth_303 VDD synth_316 VSS
++ VNB sky130_fd_sc_hd__a41oi_1
+X$651 VDD synth_245 synth_189 synth_255 VSS VDD synth_304 VNB
++ sky130_fd_sc_hd__and3_1
+X$652 VDD synth_280 synth_304 synth_303 VDD synth_305 VSS VNB
++ sky130_fd_sc_hd__o21ai_0
+X$653 VSS synth_317 synth_338 synth_265 synth_305 VDD VDD VNB
++ sky130_fd_sc_hd__a21bo_1
+X$654 VDD synth_315 VDD VSS synth_254 VNB sky130_fd_sc_hd__inv_1
+X$656 VDD synth_312 synth_314 synth_52 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$669 VDD synth_285 synth_310 synth_353 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$671 VDD synth_292 synth_250 synth_306 VSS VDD VNB sky130_fd_sc_hd__nand2b_1
+X$674 VDD synth_209 synth_235 VDD synth_326 VSS VNB sky130_fd_sc_hd__xor2_1
+X$681 VDD synth_275 synth_287 synth_345 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$683 VDD synth_217 synth_157 synth_323 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$690 VDD synth_281 VSS VDD synth_230 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$701 VDD synth_224 synth_234 synth_244 VSS VDD synth_204 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$703 VSS synth_282 synth_169 synth_204 synth_253 synth_237 synth_205 VDD VDD
++ VNB sky130_fd_sc_hd__o311a_1
+X$705 VDD synth_198 synth_169 synth_107 synth_206 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$706 VDD synth_240 synth_206 synth_207 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$707 VDD synth_70 synth_142 synth_225 synth_226 VDD VSS VNB
++ sky130_fd_sc_hd__or3_1
+X$708 VDD synth_226 synth_204 synth_207 synth_70 synth_216 VSS VDD VNB
++ sky130_fd_sc_hd__o22a_1
+X$709 VSS synth_108 synth_226 synth_204 synth_207 synth_70 synth_220 VDD VDD
++ VNB sky130_fd_sc_hd__o221a_2
+X$717 VDD synth_241 synth_220 synth_122 VDD synth_247 VSS VNB
++ sky130_fd_sc_hd__o21a_1
+X$718 VSS synth_241 synth_227 synth_41 VDD synth_165 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$720 VDD synth_239 synth_227 synth_238 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$721 VSS synth_239 synth_228 synth_81 VDD synth_146 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$722 VDD synth_228 synth_208 synth_229 synth_222 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$724 VDD synth_221 synth_208 synth_219 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$727 VSS synth_236 synth_229 synth_59 VDD synth_117 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$729 VDD synth_157 synth_229 synth_235 synth_210 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$730 VDD synth_252 synth_210 synth_233 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$734 VDD synth_232 synth_196 VDD synth_231 VSS VNB sky130_fd_sc_hd__xor2_1
+X$735 VDD synth_157 synth_196 synth_191 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$737 VSS synth_1261 synth_214 synth_105 VDD synth_42 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$740 VDD operand_b[14] VSS VDD synth_42 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$744 VSS synth_242 synth_1391 synth_230 VDD synth_271 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$746 VSS synth_272 synth_183 synth_242 VDD VDD VNB sky130_fd_sc_hd__nand2b_4
+X$752 VDD synth_171 synth_243 synth_274 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$753 VDD synth_243 synth_149 synth_223 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$754 VDD synth_167 synth_213 synth_260 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$755 VDD synth_167 synth_213 synth_149 VDD synth_224 VSS VNB
++ sky130_fd_sc_hd__o21ai_0
+X$756 VDD synth_149 synth_142 synth_277 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$757 VSS synth_237 synth_234 synth_144 synth_279 synth_224 synth_244 VDD VDD
++ VNB sky130_fd_sc_hd__a2111o_1
+X$759 VDD synth_144 synth_142 synth_253 VSS VDD VNB sky130_fd_sc_hd__nand2b_1
+X$762 VDD synth_144 synth_107 synth_39 VDD synth_240 VSS VNB
++ sky130_fd_sc_hd__o21ai_0
+X$763 VDD synth_169 synth_107 synth_225 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$768 VDD synth_144 synth_39 synth_107 synth_261 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$772 VDD synth_245 synth_255 synth_264 synth_254 VSS VDD synth_280 VNB
++ sky130_fd_sc_hd__a31oi_1
+X$773 VSS synth_1273 synth_264 synth_189 VDD synth_265 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$776 VDD synth_122 synth_246 synth_241 synth_239 synth_248 VDD VSS VNB
++ sky130_fd_sc_hd__o211ai_1
+X$781 VDD synth_227 synth_247 synth_295 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$783 VDD synth_227 synth_247 synth_221 synth_239 synth_276 VDD VSS VNB
++ sky130_fd_sc_hd__o211ai_1
+X$784 VDD synth_228 synth_238 synth_248 synth_297 VSS VDD VNB
++ sky130_fd_sc_hd__nand3b_1
+X$785 VDD synth_222 synth_238 synth_248 synth_249 VSS VDD synth_209 VNB
++ sky130_fd_sc_hd__a31oi_1
+X$786 VDD synth_208 synth_228 synth_221 VSS VDD synth_283 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$788 VDD synth_229 synth_236 synth_219 VSS VDD synth_249 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$790 VDD synth_235 synth_157 synth_236 VSS VDD synth_291 VNB
++ sky130_fd_sc_hd__and3_1
+X$792 VDD synth_157 synth_250 synth_252 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$793 VSS synth_235 synth_250 synth_82 VDD synth_75 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$800 VSS synth_1272 synth_211 synth_82 VDD synth_270 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$801 VDD synth_42 VDD VSS synth_269 VNB sky130_fd_sc_hd__inv_1
+X$802 VSS synth_196 synth_1393 synth_105 VDD synth_269 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$812 VDD synth_530 VSS VDD synth_558 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$813 VSS synth_450 synth_530 synth_448 synth_548 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$816 VDD synth_516 synth_537 synth_530 synth_542 VSS VDD synth_509 VNB
++ sky130_fd_sc_hd__and4_1
+X$817 VDD synth_564 synth_542 synth_563 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$826 VSS synth_413 synth_543 synth_437 synth_567 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$827 VDD synth_543 synth_517 synth_553 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$828 VDD synth_560 synth_523 VDD synth_544 VSS VNB sky130_fd_sc_hd__xor2_1
+X$830 VSS synth_413 synth_569 synth_394 synth_598 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$833 VSS synth_413 synth_531 synth_394 synth_556 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$835 VSS synth_1257 synth_538 synth_574 VDD synth_571 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$836 VDD synth_538 synth_531 synth_557 synth_434 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$839 VDD synth_547 synth_531 synth_573 synth_555 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$841 VDD synth_561 synth_547 VDD synth_572 VSS VNB sky130_fd_sc_hd__xor2_1
+X$842 VDD synth_574 synth_531 synth_571 synth_430 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$844 VSS synth_559 synth_430 synth_423 synth_422 synth_552 VDD VDD VNB
++ sky130_fd_sc_hd__nor4_2
+X$845 VDD synth_434 synth_453 synth_551 synth_422 VSS synth_546 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$846 VDD synth_546 synth_562 VDD synth_566 VSS VNB sky130_fd_sc_hd__xor2_1
+X$850 VDD synth_531 VSS VDD transition_count[2] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$853 VDD synth_547 VSS VDD transition_count[15] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$857 VDD synth_537 VSS VDD synth_539 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$867 VDD synth_530 synth_537 synth_541 synth_564 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$869 VSS synth_450 synth_542 synth_448 synth_563 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$871 VSS synth_450 synth_565 synth_437 synth_576 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$872 VDD synth_542 VSS VDD synth_577 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$879 VDD synth_543 VSS VDD synth_579 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$880 VDD synth_517 VSS VDD synth_578 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$882 VSS synth_568 synth_500 VDD VDD VNB sky130_fd_sc_hd__clkbuf_16
+X$889 VSS synth_413 synth_571 synth_394 synth_581 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$890 VSS synth_580 synth_573 synth_574 VDD synth_571 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$894 VSS synth_413 synth_547 synth_570 synth_572 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$902 VSS synth_413 synth_562 synth_411 synth_566 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$904 VDD synth_562 VSS VDD transition_count[14] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$908 VDD synth_354 VSS VDD synth_347 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$911 VSS synth_340 synth_300 synth_363 synth_349 synth_256 VDD VDD VNB
++ sky130_fd_sc_hd__fa_1
+X$912 VDD synth_319 VSS VDD synth_328 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$915 VDD synth_167 synth_340 synth_309 VSS VDD VNB sky130_fd_sc_hd__nand2b_1
+X$919 VDD synth_330 synth_279 synth_351 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$920 VDD synth_282 synth_171 synth_33 synth_333 VSS synth_319 VDD VNB
++ sky130_fd_sc_hd__a211oi_1
+X$923 VDD synth_171 synth_121 synth_337 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$928 VDD synth_341 synth_135 synth_303 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$929 VSS synth_1266 synth_341 synth_189 VDD synth_293 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$930 VDD synth_316 synth_293 synth_280 VSS VDD synth_317 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$934 VDD synth_311 synth_171 synth_356 synth_320 synth_53 VDD VSS VNB
++ sky130_fd_sc_hd__a31o_2
+X$936 VDD synth_321 synth_343 synth_202 VSS VDD synth_314 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$938 VDD synth_321 synth_343 synth_113 VSS VDD synth_336 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$939 VDD synth_338 synth_294 synth_335 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$941 VDD synth_338 synth_296 synth_332 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$943 VDD synth_364 synth_331 synth_334 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$944 VDD synth_321 synth_343 synth_163 VSS VDD synth_331 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$945 VDD synth_338 synth_278 synth_367 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$947 VDD synth_366 synth_322 synth_49 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$948 VDD synth_321 synth_343 synth_200 VSS VDD synth_322 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$951 VDD synth_338 synth_353 synth_329 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$955 VDD synth_321 synth_343 synth_323 VSS VDD synth_311 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$956 VDD synth_338 synth_326 synth_327 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$958 VDD synth_273 synth_324 synth_346 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$960 VDD synth_215 synth_324 synth_348 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$969 VSS synth_1274 synth_272 synth_347 VDD synth_358 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$970 VDD synth_347 VDD VSS synth_359 VNB sky130_fd_sc_hd__inv_1
+X$971 VSS synth_339 synth_300 synth_359 VDD synth_358 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$977 VDD synth_230 VDD VSS synth_349 VNB sky130_fd_sc_hd__inv_1
+X$978 VDD synth_184 synth_340 synth_171 synth_361 VDD VSS VNB
++ sky130_fd_sc_hd__mux2i_1
+X$981 VDD synth_340 synth_167 VDD synth_355 VSS VNB sky130_fd_sc_hd__xor2_1
+X$982 VDD synth_339 synth_363 synth_355 synth_350 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$984 VDD synth_350 synth_351 synth_308 VSS VDD synth_255 VNB
++ sky130_fd_sc_hd__and3_1
+X$985 VDD synth_308 synth_376 synth_135 synth_351 VSS synth_313 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$988 VDD synth_171 synth_139 synth_333 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1000 VDD synth_33 VDD VSS synth_356 VNB sky130_fd_sc_hd__inv_1
+X$1002 VDD synth_171 synth_356 synth_344 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1004 VDD synth_189 synth_338 synth_342 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$1005 VDD synth_344 synth_342 synth_335 VSS VDD synth_312 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$1006 VDD synth_357 synth_336 synth_96 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$1014 VDD synth_344 synth_342 synth_332 VSS VDD synth_357 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$1016 VDD synth_344 synth_342 synth_367 VSS VDD synth_364 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$1019 VDD synth_365 synth_352 synth_342 VDD synth_320 VSS VNB
++ sky130_fd_sc_hd__o21ai_0
+X$1020 VDD synth_344 synth_342 synth_329 VSS VDD synth_366 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$1023 VDD synth_157 synth_306 synth_365 VDD VSS VNB sky130_fd_sc_hd__and2_1
+X$1024 VDD synth_157 synth_306 synth_338 VDD synth_352 VSS VNB
++ sky130_fd_sc_hd__o21ai_0
+X$1027 VDD synth_344 synth_342 synth_327 VSS VDD synth_373 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$1031 VDD synth_321 synth_343 synth_218 VSS VDD synth_378 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$1033 VDD synth_342 synth_338 synth_346 VSS VDD synth_362 VNB
++ sky130_fd_sc_hd__a21boi_0
+X$1034 VDD synth_343 synth_231 synth_321 VSS VDD synth_360 VNB
++ sky130_fd_sc_hd__a21o_1
+X$1043 VDD synth_461 VSS VDD synth_474 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1044 VSS synth_450 synth_476 synth_448 synth_475 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1045 VDD synth_496 synth_476 synth_475 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1046 VDD synth_477 synth_466 synth_483 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1054 VDD synth_461 synth_491 synth_498 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1055 VDD synth_510 synth_491 synth_484 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1058 VDD synth_493 synth_471 VDD synth_478 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1059 VSS synth_413 synth_471 synth_437 synth_478 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1065 VDD synth_479 synth_462 synth_487 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1067 VDD synth_488 synth_479 VDD synth_489 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1071 VDD synth_480 VDD VSS synth_495 VNB sky130_fd_sc_hd__inv_1
+X$1074 VDD synth_479 VSS VDD count_16bit[6] VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1081 VDD synth_486 synth_469 VDD synth_485 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1082 VDD synth_453 synth_422 synth_434 synth_473 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$1083 VDD synth_522 synth_423 synth_430 synth_422 VSS synth_499 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$1084 VSS synth_500 synth_411 VDD VDD VNB sky130_fd_sc_hd__clkbuf_16
+X$1085 VSS synth_413 synth_470 synth_411 synth_482 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1091 VDD synth_476 VSS VDD synth_490 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1098 VDD synth_509 synth_508 synth_496 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1099 VSS synth_497 synth_520 synth_466 VDD synth_460 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$1101 VSS synth_1268 synth_510 synth_466 VDD synth_460 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$1102 VDD synth_466 synth_501 synth_460 VSS VDD synth_513 VNB
++ sky130_fd_sc_hd__and3_1
+X$1103 VDD synth_512 synth_498 synth_511 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1104 VDD synth_461 synth_512 synth_491 synth_492 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1105 VDD synth_501 synth_383 synth_492 synth_477 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1107 VDD synth_383 synth_513 synth_492 synth_445 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1108 VDD synth_468 synth_456 synth_471 VSS VDD synth_491 VNB
++ sky130_fd_sc_hd__and3_1
+X$1111 VDD synth_502 synth_517 synth_514 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1113 VDD synth_468 VDD VSS synth_503 VNB sky130_fd_sc_hd__inv_1
+X$1114 VDD synth_503 synth_502 synth_493 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1116 VDD synth_456 VSS VDD synth_494 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1117 VDD synth_495 synth_504 synth_502 synth_488 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$1118 VDD synth_504 synth_445 synth_505 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1119 VDD synth_505 synth_495 synth_506 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1120 VSS synth_413 synth_480 synth_394 synth_506 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1124 VSS synth_500 synth_394 VDD VDD VNB sky130_fd_sc_hd__clkbuf_16
+X$1126 VDD synth_480 VSS VDD count_16bit[5] VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1130 VSS synth_413 synth_469 synth_411 synth_485 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1133 VDD synth_470 synth_481 synth_507 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1149 VDD synth_508 synth_516 VDD synth_515 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1150 VSS synth_450 synth_516 synth_448 synth_515 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1152 VSS synth_448 VDD VDD VNB sky130_fd_sc_hd__clkbuf_8
+X$1153 VDD synth_509 synth_476 synth_520 VSS VDD synth_512 VNB
++ sky130_fd_sc_hd__and3_1
+X$1155 VDD synth_511 synth_510 synth_516 VSS VDD synth_521 VNB
++ sky130_fd_sc_hd__and3_1
+X$1158 VDD synth_513 synth_383 synth_511 VSS VDD synth_508 VNB
++ sky130_fd_sc_hd__and3_1
+X$1161 VDD synth_383 synth_501 synth_510 synth_492 VDD synth_502 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$1162 VDD synth_513 synth_517 synth_383 synth_492 VDD synth_550 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$1163 VSS synth_500 synth_437 VDD VDD VNB sky130_fd_sc_hd__clkbuf_16
+X$1166 VDD synth_553 synth_502 synth_560 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1167 VDD synth_471 VSS VDD synth_528 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1171 VDD synth_495 synth_504 synth_462 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1174 VDD synth_523 VSS VDD synth_527 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1178 VDD synth_524 synth_501 synth_526 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$1179 VSS synth_413 synth_524 synth_394 synth_526 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1182 VDD synth_533 VDD VSS synth_423 VNB sky130_fd_sc_hd__buf_4
+X$1189 VDD synth_481 synth_464 synth_522 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1191 VDD synth_434 synth_453 synth_507 synth_422 VSS synth_518 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$1193 VDD synth_518 synth_525 VDD synth_519 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1194 VSS synth_413 synth_525 synth_411 synth_519 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1196 VDD synth_470 VSS VDD transition_count[11] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1199 VDD synth_516 VSS VDD synth_540 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1201 VDD synth_537 synth_516 synth_508 synth_529 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1203 VDD synth_529 synth_530 synth_548 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1205 VDD synth_541 synth_537 VDD synth_549 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1209 VSS synth_500 synth_448 VDD VDD VNB sky130_fd_sc_hd__clkbuf_16
+X$1211 VDD synth_521 synth_501 synth_383 VSS VDD synth_541 VNB
++ sky130_fd_sc_hd__and3_1
+X$1215 VDD synth_437 VDD VSS VNB sky130_fd_sc_hd__clkinv_2
+X$1216 VDD synth_550 synth_543 synth_567 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1219 VSS synth_413 synth_517 synth_437 synth_514 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1220 VDD synth_523 synth_543 synth_517 synth_504 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1221 VSS synth_413 synth_523 synth_437 synth_544 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1229 VDD synth_545 synth_531 VDD synth_556 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1230 VDD synth_422 synth_532 synth_545 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1233 VDD synth_538 synth_557 synth_532 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1235 VDD synth_533 VDD VSS synth_557 VNB sky130_fd_sc_hd__inv_1
+X$1237 VDD synth_524 synth_501 synth_555 synth_453 synth_534 synth_533 VDD VSS
++ VNB sky130_fd_sc_hd__o311ai_1
+X$1239 VDD synth_422 synth_423 synth_430 synth_554 VSS synth_561 VDD VNB
++ sky130_fd_sc_hd__nor4b_1
+X$1240 VDD synth_534 synth_453 synth_554 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1243 VDD synth_535 synth_464 synth_552 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1244 VDD synth_536 synth_562 synth_535 synth_534 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1248 VDD synth_536 synth_535 synth_551 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1249 VDD synth_481 synth_470 synth_525 VSS VDD synth_535 VNB
++ sky130_fd_sc_hd__and3_1
+X$1255 VDD synth_525 VSS VDD transition_count[12] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1269 VSS synth_450 synth_537 synth_448 synth_549 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1271 VDD synth_589 synth_587 synth_593 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1275 VDD synth_596 synth_565 VDD synth_576 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1283 VDD synth_383 synth_585 VDD VSS VNB sky130_fd_sc_hd__inv_6
+X$1285 VSS synth_585 synth_569 synth_422 VDD VDD VNB sky130_fd_sc_hd__xnor2_4
+X$1289 VSS synth_581 synth_571 synth_580 synth_586 VDD VDD VNB
++ sky130_fd_sc_hd__mux2_2
+X$1290 VDD synth_423 synth_422 synth_586 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1298 VDD synth_559 synth_536 VDD synth_575 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1299 VSS synth_413 synth_536 synth_570 synth_575 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1303 VDD synth_571 VSS VDD transition_count[1] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1313 VSS synth_450 synth_587 synth_448 synth_593 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1315 VDD synth_582 synth_587 synth_583 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1316 VDD synth_383 synth_584 synth_583 synth_588 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_2
+X$1317 VDD synth_383 synth_584 synth_589 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$1324 VSS synth_450 synth_600 synth_592 synth_599 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1327 VSS synth_598 synth_569 synth_585 synth_501 VDD VDD VNB
++ sky130_fd_sc_hd__mux2_2
+X$1328 VDD synth_585 VSS VDD synth_597 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1337 VDD synth_586 synth_574 VDD synth_594 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1338 VSS synth_413 synth_574 synth_595 synth_594 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1345 VDD synth_574 VSS VDD transition_count[0] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1347 VDD synth_536 VSS VDD transition_count[13] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1363 VSS synth_450 synth_704 synth_601 synth_703 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1364 VDD synth_706 synth_704 synth_703 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1366 VDD synth_704 VSS VDD synth_719 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1381 VDD synth_729 VSS VDD synth_712 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1382 VDD synth_630 VSS VDD synth_736 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1383 VDD synth_664 VSS VDD synth_737 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1384 VDD synth_616 VSS VDD synth_732 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1385 VDD synth_687 VSS VDD synth_730 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1388 VDD synth_689 VSS VDD synth_714 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1391 VDD synth_627 VSS VDD synth_726 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1395 VDD synth_707 synth_676 synth_708 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1411 VDD synth_683 VSS VDD synth_718 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1412 VDD synth_640 VSS VDD synth_717 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1417 VDD synth_684 VSS VDD synth_720 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1418 VDD synth_694 VSS VDD synth_721 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1422 VDD synth_609 VSS VDD synth_723 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1424 VDD synth_618 VSS VDD synth_734 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1427 VDD synth_691 VSS VDD synth_727 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1431 VDD synth_632 VSS VDD synth_735 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1436 VDD synth_603 VSS VDD synth_738 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1438 VDD synth_731 VSS VDD synth_501 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1440 VDD synth_635 VSS VDD synth_728 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1444 VDD synth_666 VSS VDD synth_724 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1451 VDD synth_677 VSS VDD synth_725 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1452 VDD synth_676 VSS VDD synth_722 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1469 VSS synth_450 synth_683 synth_601 synth_697 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1470 VDD synth_640 synth_588 synth_678 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1471 VDD synth_640 synth_649 synth_683 synth_704 VSS VDD synth_692 VNB
++ sky130_fd_sc_hd__and4_1
+X$1473 VDD synth_684 synth_692 synth_588 synth_693 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1474 VDD synth_698 synth_684 synth_680 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1477 VDD synth_693 synth_694 synth_700 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1478 VDD synth_692 synth_694 synth_684 VSS VDD synth_661 VNB
++ sky130_fd_sc_hd__and3_1
+X$1483 VDD synth_661 synth_662 synth_674 synth_691 VSS VDD synth_611 VNB
++ sky130_fd_sc_hd__and4_1
+X$1484 VSS synth_450 synth_691 synth_592 synth_701 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1488 VSS synth_413 synth_664 synth_595 synth_690 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1489 VDD synth_603 synth_664 synth_685 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1490 VDD synth_685 synth_619 synth_686 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1491 VDD synth_686 synth_687 VDD synth_695 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1493 VDD synth_603 synth_689 synth_687 synth_664 VDD synth_622 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$1494 VDD synth_688 synth_689 VDD synth_715 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1501 VDD synth_666 synth_636 synth_713 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1502 VSS synth_413 synth_668 synth_570 synth_699 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1503 VDD synth_666 synth_677 synth_668 synth_636 VDD synth_707 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$1504 VSS synth_413 synth_677 synth_570 synth_696 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1515 VDD synth_702 synth_683 synth_697 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1516 VDD synth_649 synth_640 synth_606 synth_702 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1517 VDD synth_640 synth_683 synth_649 synth_588 VDD synth_706 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$1519 VDD synth_649 VSS VDD synth_709 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1520 VDD synth_692 synth_606 synth_698 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1521 VSS synth_450 synth_694 synth_601 synth_700 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1524 VDD synth_565 VSS VDD synth_711 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1528 VDD synth_661 synth_674 synth_662 synth_606 VDD synth_705 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$1529 VDD synth_705 synth_691 synth_701 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1530 VDD synth_662 VSS VDD synth_733 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1531 VDD synth_712 VSS VDD synth_450 VNB sky130_fd_sc_hd__inv_2
+X$1534 VDD synth_674 VSS VDD synth_716 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1541 VSS synth_413 synth_687 synth_595 synth_695 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1543 VSS synth_413 synth_689 synth_595 synth_715 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1544 VDD synth_713 synth_668 synth_699 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1545 VDD synth_668 VSS VDD synth_710 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1551 VDD synth_679 synth_677 synth_696 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1553 VSS synth_413 synth_676 synth_570 synth_708 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1570 VDD synth_606 synth_640 VDD synth_633 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1573 VSS synth_1263 synth_614 synth_587 VDD synth_582 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$1577 VSS synth_450 synth_609 synth_592 synth_641 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1580 VDD synth_643 synth_617 synth_604 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1581 VSS synth_450 synth_618 synth_592 synth_645 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1586 VSS synth_413 synth_632 synth_592 synth_655 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1587 VSS synth_657 synth_634 synth_630 VDD synth_632 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$1588 VDD synth_619 synth_603 synth_629 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1589 VDD synth_635 synth_616 synth_634 synth_620 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1590 VDD synth_621 synth_622 synth_620 synth_501 synth_646 VSS VDD VNB
++ sky130_fd_sc_hd__o31a_1
+X$1591 VDD synth_644 synth_635 VDD synth_660 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1597 VDD synth_642 synth_627 synth_626 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1598 VDD synth_602 synth_627 synth_637 synth_621 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1600 VSS synth_500 synth_570 VDD VDD VNB sky130_fd_sc_hd__clkbuf_16
+X$1606 VDD synth_638 VSS VDD total_count[12] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1617 VSS synth_450 synth_640 synth_601 synth_633 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1620 VDD synth_582 VSS VDD synth_651 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1622 VDD synth_565 synth_610 synth_588 synth_652 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1630 VDD synth_611 synth_617 synth_600 synth_588 VDD synth_654 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$1631 VSS synth_500 synth_592 VDD VDD VNB sky130_fd_sc_hd__clkbuf_16
+X$1634 VSS synth_655 synth_632 synth_657 synth_646 VDD VDD VNB
++ sky130_fd_sc_hd__mux2_2
+X$1635 VDD synth_646 synth_630 VDD synth_631 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1637 VDD synth_632 synth_630 synth_616 synth_646 VDD synth_619 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$1642 VDD synth_659 synth_616 synth_658 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1644 VSS synth_500 synth_595 VDD VDD VNB sky130_fd_sc_hd__clkbuf_16
+X$1645 VSS synth_413 synth_635 synth_595 synth_660 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1646 VDD synth_627 synth_637 synth_636 synth_656 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1647 VDD synth_637 synth_615 synth_642 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1651 VDD synth_570 VSS VDD VNB sky130_fd_sc_hd__clkbuf_1
+X$1654 VDD synth_648 synth_638 synth_639 VSS VDD synth_637 VNB
++ sky130_fd_sc_hd__and3_1
+X$1656 VSS synth_413 synth_639 synth_570 synth_650 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1657 VDD synth_639 VSS VDD total_count[11] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1673 VDD synth_109 VDD VSS synth_408 VNB sky130_fd_sc_hd__inv_1
+X$1674 VDD synth_433 VDD VSS synth_395 VNB sky130_fd_sc_hd__inv_1
+X$1686 VDD synth_430 synth_423 synth_422 synth_393 VDD VSS synth_427 VNB
++ sky130_fd_sc_hd__o31ai_1
+X$1688 VDD synth_434 synth_422 synth_393 synth_428 VSS VDD VNB
++ sky130_fd_sc_hd__nor3b_1
+X$1693 VDD synth_435 synth_423 synth_430 synth_422 VSS synth_431 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$1696 VDD synth_431 synth_432 VDD synth_425 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1697 VSS synth_413 synth_432 synth_411 synth_425 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1701 VDD synth_432 VSS VDD transition_count[9] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1739 VSS synth_413 synth_436 synth_411 synth_442 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1745 VDD synth_441 synth_440 VDD synth_449 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1746 VDD synth_436 VSS VDD transition_count[8] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1749 VDD synth_393 VSS VDD transition_count[3] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1764 VSS synth_450 synth_649 synth_601 synth_667 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1767 VDD synth_587 VSS VDD synth_669 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1773 VSS synth_450 synth_662 synth_592 synth_671 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1774 VDD synth_654 synth_618 synth_645 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1776 VDD synth_617 VSS VDD synth_672 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1783 VSS synth_1265 synth_647 synth_630 VDD synth_632 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$1784 VDD synth_603 synth_647 synth_616 synth_646 VDD synth_682 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$1785 VDD synth_647 synth_646 synth_659 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1787 VDD synth_647 synth_616 synth_646 synth_665 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1788 VDD synth_595 VSS VDD VNB sky130_fd_sc_hd__clkbuf_1
+X$1790 VDD synth_622 synth_665 synth_636 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1797 VSS synth_413 synth_666 synth_570 synth_670 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1799 VDD synth_639 synth_648 synth_636 synth_653 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1800 VDD synth_625 synth_639 synth_650 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1812 VDD synth_678 synth_649 synth_667 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1815 VDD synth_601 VDD VSS VNB sky130_fd_sc_hd__clkinv_2
+X$1816 VSS synth_500 synth_601 VDD VDD VNB sky130_fd_sc_hd__clkbuf_16
+X$1817 VSS synth_450 synth_684 synth_601 synth_680 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1819 VDD synth_661 synth_606 synth_681 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1820 VDD synth_681 synth_662 synth_671 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1821 VDD synth_662 synth_661 synth_588 synth_673 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1825 VDD synth_673 synth_674 synth_663 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1826 VSS synth_450 synth_674 synth_592 synth_663 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1832 VDD synth_682 synth_664 synth_690 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1837 VDD synth_687 synth_603 synth_664 synth_675 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1838 VDD synth_675 synth_665 synth_688 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1839 VDD synth_622 synth_619 synth_615 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1844 VDD synth_615 synth_666 VDD synth_670 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1849 VDD synth_668 synth_666 synth_615 synth_679 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1851 VDD synth_676 synth_666 synth_668 synth_677 VSS VDD synth_648 VNB
++ sky130_fd_sc_hd__and4_1
+X$1869 VSS synth_450 synth_582 synth_601 synth_623 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1873 VDD synth_590 synth_591 synth_589 synth_596 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$1874 VDD synth_591 synth_605 synth_501 VDD synth_584 VSS VNB
++ sky130_fd_sc_hd__o21ai_0
+X$1875 VDD synth_590 synth_383 synth_584 synth_606 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_2
+X$1878 VDD synth_607 synth_600 synth_599 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1879 VSS synth_450 synth_617 synth_592 synth_604 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1888 VSS synth_413 synth_603 synth_595 synth_629 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1896 VSS synth_413 synth_602 synth_570 synth_613 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1912 VSS synth_623 synth_624 synth_582 synth_589 VDD VDD VNB
++ sky130_fd_sc_hd__mux2_2
+X$1913 VSS synth_624 synth_608 synth_587 VDD synth_582 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$1915 VDD synth_614 VDD VSS synth_590 VNB sky130_fd_sc_hd__inv_1
+X$1916 VDD synth_609 synth_565 synth_608 synth_605 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1917 VDD synth_652 synth_609 synth_641 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1918 VDD synth_591 VDD VSS synth_610 VNB sky130_fd_sc_hd__inv_1
+X$1921 VDD synth_611 synth_588 synth_607 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1922 VDD synth_600 synth_611 synth_606 synth_643 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$1925 VDD synth_600 synth_618 synth_617 synth_611 VDD synth_591 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$1926 VSS synth_592 VDD VDD VNB sky130_fd_sc_hd__clkbuf_8
+X$1927 VDD synth_600 VSS VDD synth_628 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1932 VSS synth_413 synth_630 synth_595 synth_631 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1935 VSS synth_413 synth_616 synth_595 synth_658 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1936 VDD synth_621 synth_622 synth_619 synth_644 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$1939 VSS synth_413 synth_627 synth_595 synth_626 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1940 VDD synth_656 synth_602 synth_613 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1946 VDD synth_648 synth_615 synth_625 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1947 VDD synth_653 synth_638 synth_612 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$1948 VSS synth_413 synth_638 synth_570 synth_612 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1949 VDD synth_602 VSS VDD total_count[14] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1963 VSS synth_450 synth_460 synth_448 synth_447 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1969 VSS synth_450 synth_461 synth_437 synth_451 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1972 VDD synth_455 synth_445 synth_454 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$1973 VDD synth_454 synth_456 VDD synth_472 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1981 VDD synth_463 synth_443 VDD synth_438 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1982 VSS synth_413 synth_443 synth_394 synth_438 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$1983 VDD synth_443 VSS VDD count_16bit[7] VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$1986 VDD synth_458 synth_457 VDD synth_444 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1991 VDD synth_422 synth_430 synth_439 synth_423 VSS synth_486 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$1992 VDD synth_457 synth_446 synth_439 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1995 VDD synth_473 synth_436 VDD synth_442 VSS VNB sky130_fd_sc_hd__xor2_1
+X$1996 VDD synth_436 synth_464 synth_435 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$1999 VDD synth_434 synth_453 synth_452 synth_422 VSS synth_441 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$2000 VDD synth_432 synth_436 synth_452 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$2003 VSS synth_413 synth_440 synth_411 synth_449 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$2006 VDD synth_440 VSS VDD transition_count[10] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$2008 VDD synth_466 VSS VDD synth_465 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$2009 VDD synth_460 VSS VDD synth_459 VNB sky130_fd_sc_hd__clkdlybuf4s50_1
+X$2015 VSS synth_447 synth_497 synth_460 synth_477 VDD VDD VNB
++ sky130_fd_sc_hd__mux2_2
+X$2017 VSS synth_450 synth_466 synth_448 synth_483 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$2018 VDD synth_467 synth_461 VDD synth_451 VSS VNB sky130_fd_sc_hd__xor2_1
+X$2020 VDD synth_477 synth_484 synth_467 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$2023 VDD synth_471 synth_468 synth_455 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$2026 VSS synth_413 synth_456 synth_437 synth_472 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$2027 VDD synth_450 VDD VSS synth_413 VNB sky130_fd_sc_hd__buf_4
+X$2030 VDD synth_487 synth_445 synth_463 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$2031 VDD synth_462 synth_443 synth_479 VSS VDD synth_468 VNB
++ sky130_fd_sc_hd__and3_1
+X$2032 VSS synth_413 synth_479 synth_394 synth_489 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$2038 VSS synth_413 synth_457 synth_394 synth_444 VDD VDD VNB
++ sky130_fd_sc_hd__dfrtp_1
+X$2039 VDD synth_434 synth_422 synth_446 synth_458 VSS VDD VNB
++ sky130_fd_sc_hd__nor3b_1
+X$2041 VDD synth_457 synth_469 synth_446 synth_453 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$2043 VDD synth_446 synth_457 synth_469 VSS VDD synth_464 VNB
++ sky130_fd_sc_hd__and3_1
+X$2046 VSS synth_411 VDD VDD VNB sky130_fd_sc_hd__clkbuf_8
+X$2049 VDD synth_499 synth_470 VDD synth_482 VSS VNB sky130_fd_sc_hd__xor2_1
+X$2050 VDD synth_436 synth_432 synth_440 VSS VDD synth_481 VNB
++ sky130_fd_sc_hd__and3_1
+X$2051 VDD synth_457 VSS VDD transition_count[6] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$2054 VDD synth_469 VSS VDD transition_count[7] VNB
++ sky130_fd_sc_hd__clkdlybuf4s50_1
+X$2071 VSS synth_1256 synth_38 synth_36 VDD synth_28 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$2074 VSS synth_198 synth_169 synth_36 VDD synth_30 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$2076 VDD synth_37 VDD VSS synth_47 VNB sky130_fd_sc_hd__inv_1
+X$2077 VSS synth_1258 synth_55 synth_46 VDD synth_37 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$2080 VSS synth_1264 synth_100 synth_32 VDD synth_31 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$2096 VDD synth_27 synth_42 synth_34 synth_45 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$2112 VDD synth_56 synth_43 synth_62 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$2115 VSS synth_43 synth_1389 synth_36 VDD synth_30 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$2119 VDD synth_55 synth_56 synth_39 synth_68 VSS VDD VNB
++ sky130_fd_sc_hd__nand3b_1
+X$2121 VSS synth_56 synth_1394 synth_46 VDD synth_47 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$2124 VSS synth_39 synth_70 synth_32 VDD synth_71 VDD VNB sky130_fd_sc_hd__ha_1
+X$2125 VDD synth_31 VDD VSS synth_71 VNB sky130_fd_sc_hd__inv_1
+X$2141 VDD synth_48 synth_58 synth_50 synth_40 VDD synth_44 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$2143 VDD synth_29 synth_35 synth_41 synth_80 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$2144 VDD synth_29 synth_35 synth_41 synth_65 VDD VSS VNB
++ sky130_fd_sc_hd__or3_1
+X$2147 VDD synth_29 synth_27 synth_324 VDD VSS VNB sky130_fd_sc_hd__xnor2_1
+X$2148 VDD synth_27 synth_42 synth_34 synth_64 VDD VSS VNB
++ sky130_fd_sc_hd__nand3_1
+X$2166 VDD synth_66 synth_62 synth_54 synth_56 synth_83 synth_90 VDD VSS VNB
++ sky130_fd_sc_hd__o221ai_1
+X$2167 VDD synth_54 synth_56 synth_83 VSS VDD synth_63 VNB
++ sky130_fd_sc_hd__and3_1
+X$2169 VDD synth_38 synth_56 synth_43 synth_66 VSS VDD VNB
++ sky130_fd_sc_hd__nand3b_1
+X$2172 VDD synth_38 VDD VSS synth_54 VNB sky130_fd_sc_hd__inv_1
+X$2177 VDD synth_56 synth_55 synth_94 VSS VDD VNB sky130_fd_sc_hd__nand2b_1
+X$2178 VDD synth_54 synth_102 synth_56 VSS VDD synth_87 VNB
++ sky130_fd_sc_hd__a21o_1
+X$2179 VDD synth_68 synth_72 synth_57 synth_39 synth_54 synth_67 VDD VSS VNB
++ sky130_fd_sc_hd__o221ai_1
+X$2180 VDD synth_56 synth_39 synth_72 VDD VSS VNB sky130_fd_sc_hd__or2_2
+X$2181 VDD synth_55 VDD VSS synth_57 VNB sky130_fd_sc_hd__inv_1
+X$2192 VSS synth_1262 synth_73 synth_35 VDD synth_58 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$2193 VDD synth_58 VDD VSS synth_97 VNB sky130_fd_sc_hd__inv_1
+X$2202 VSS synth_1255 synth_95 synth_59 VDD synth_40 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$2205 VDD synth_40 synth_50 synth_58 synth_48 VSS synth_74 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$2207 VDD synth_59 synth_81 synth_69 synth_82 VDD synth_79 VSS VNB
++ sky130_fd_sc_hd__nand4_1
+X$2209 VDD synth_78 synth_79 synth_80 synth_77 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$2210 VDD synth_45 synth_74 synth_60 synth_75 VSS VDD synth_92 VNB
++ sky130_fd_sc_hd__and4_1
+X$2211 VDD synth_61 synth_92 synth_91 synth_77 synth_76 VSS VDD VNB
++ sky130_fd_sc_hd__o22ai_1
+X$2212 VDD synth_64 synth_60 synth_75 synth_44 VSS synth_61 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$2229 VDD synth_106 VDD VSS synth_83 VNB sky130_fd_sc_hd__inv_1
+X$2232 VDD synth_98 synth_84 synth_99 VSS VDD synth_160 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$2233 VDD synth_98 synth_43 synth_84 synth_99 VDD synth_102 VSS VNB
++ sky130_fd_sc_hd__a211o_1
+X$2234 VDD synth_43 synth_72 synth_98 synth_84 synth_99 VSS VDD synth_93 VNB
++ sky130_fd_sc_hd__a2111oi_0
+X$2235 VDD synth_100 synth_85 synth_94 VSS VDD synth_101 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$2237 VDD synth_85 synth_38 synth_55 synth_86 VSS VDD VNB
++ sky130_fd_sc_hd__nor3_1
+X$2239 VSS synth_121 synth_67 synth_93 synth_102 synth_86 VDD VDD VNB
++ sky130_fd_sc_hd__a211oi_2
+X$2240 VDD synth_39 VDD VSS synth_85 VNB sky130_fd_sc_hd__inv_1
+X$2243 VDD synth_39 synth_57 synth_87 VSS VDD synth_103 VNB
++ sky130_fd_sc_hd__a21oi_1
+X$2250 VDD synth_73 synth_85 synth_108 synth_100 VSS synth_88 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$2251 VDD synth_100 synth_103 synth_110 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$2256 VSS synth_108 synth_122 synth_35 VDD synth_97 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$2268 VSS synth_1271 synth_119 synth_81 VDD synth_50 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$2270 VDD synth_48 VDD VSS synth_118 VNB sky130_fd_sc_hd__inv_1
+X$2272 VDD synth_95 synth_104 synth_140 VSS VDD VNB sky130_fd_sc_hd__nor2_1
+X$2273 VDD synth_40 VDD VSS synth_117 VNB sky130_fd_sc_hd__inv_1
+X$2274 VSS synth_1275 synth_104 synth_69 VDD synth_48 VDD VNB
++ sky130_fd_sc_hd__ha_1
+X$2276 VDD synth_81 synth_69 synth_59 synth_82 synth_116 VDD VSS VNB
++ sky130_fd_sc_hd__or4_1
+X$2283 VDD synth_65 synth_105 synth_89 synth_116 VSS synth_91 VDD VNB
++ sky130_fd_sc_hd__nor4_1
+X$2285 VDD synth_89 synth_105 synth_78 VDD VSS VNB sky130_fd_sc_hd__nand2_1
+X$2301 VDD synth_28 VDD VSS synth_30 VNB sky130_fd_sc_hd__inv_1
+.ENDS precision_lock_system_opt
+
+.SUBCKT sky130_fd_sc_hd__a311oi_1 VPB A3 A2 B1 A1 C1 VPWR Y VGND VNB
+M$1 synth_1 A3 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=137500000000P PS=2520000U PD=1275000U
+M$2 VPWR A2 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=137500000000P
++ AD=140000000000P PS=1275000U PD=1280000U
+M$3 synth_1 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=140000000000P
++ AD=165000000000P PS=1280000U PD=1330000U
+M$4 synth_2 B1 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=172500000000P PS=1330000U PD=1345000U
+M$5 Y C1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=172500000000P
++ AD=260000000000P PS=1345000U PD=2520000U
+M$6 synth_4 A3 VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=89375000000P PS=1820000U PD=925000U
+M$7 synth_3 A2 synth_4 VNB nfet_01v8 L=150000U W=650000U AS=89375000000P
++ AD=91000000000P PS=925000U PD=930000U
+M$8 Y A1 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=91000000000P
++ AD=115375000000P PS=930000U PD=1005000U
+M$9 VGND B1 Y VNB nfet_01v8 L=150000U W=650000U AS=115375000000P
++ AD=112125000000P PS=1005000U PD=995000U
+M$10 Y C1 VGND VNB nfet_01v8 L=150000U W=650000U AS=112125000000P
++ AD=169000000000P PS=995000U PD=1820000U
+.ENDS sky130_fd_sc_hd__a311oi_1
+
+.SUBCKT sky130_fd_sc_hd__o22ai_1 VPB B1 B2 A2 A1 Y VGND VPWR VNB
+M$1 synth_3 B1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=112500000000P PS=2520000U PD=1225000U
+M$2 Y B2 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=112500000000P
++ AD=232500000000P PS=1225000U PD=1465000U
+M$3 synth_2 A2 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=232500000000P
++ AD=105000000000P PS=1465000U PD=1210000U
+M$4 VPWR A1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=105000000000P
++ AD=270000000000P PS=1210000U PD=2540000U
+M$5 Y B1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=92625000000P PS=1820000U PD=935000U
+M$6 synth_1 B2 Y VNB nfet_01v8 L=150000U W=650000U AS=92625000000P
++ AD=115375000000P PS=935000U PD=1005000U
+M$7 VGND A2 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=115375000000P
++ AD=87750000000P PS=1005000U PD=920000U
+M$8 synth_1 A1 VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+.ENDS sky130_fd_sc_hd__o22ai_1
+
+.SUBCKT sky130_fd_sc_hd__a22oi_1 VPB B2 B1 A1 A2 VPWR Y VGND VNB
+M$1 synth_1 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$2 VPWR A2 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=300000000000P PS=1270000U PD=2600000U
+M$3 synth_1 B2 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$4 Y B1 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=260000000000P PS=1270000U PD=2520000U
+M$5 synth_2 A1 Y VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=68250000000P PS=1820000U PD=860000U
+M$6 VGND A2 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=68250000000P
++ AD=234000000000P PS=860000U PD=2020000U
+M$7 synth_3 B2 VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=74750000000P PS=1820000U PD=880000U
+M$8 Y B1 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=74750000000P
++ AD=169000000000P PS=880000U PD=1820000U
+.ENDS sky130_fd_sc_hd__a22oi_1
+
+.SUBCKT sky130_fd_sc_hd__o41ai_1 VPB B1 A4 A3 A1 A2 VGND Y VPWR VNB
+M$1 Y B1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$2 synth_4 A4 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=312500000000P PS=1270000U PD=1625000U
+M$3 synth_3 A3 synth_4 VPB pfet_01v8_hvt L=150000U W=1000000U AS=312500000000P
++ AD=135000000000P PS=1625000U PD=1270000U
+M$4 synth_2 A2 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=175000000000P PS=1270000U PD=1350000U
+M$5 VPWR A1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=175000000000P
++ AD=280000000000P PS=1350000U PD=2560000U
+M$6 synth_1 B1 Y VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=203125000000P PS=1820000U PD=1275000U
+M$7 VGND A4 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=203125000000P
++ AD=87750000000P PS=1275000U PD=920000U
+M$8 synth_1 A3 VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=87750000000P PS=920000U PD=920000U
+M$9 VGND A2 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=113750000000P PS=920000U PD=1000000U
+M$10 synth_1 A1 VGND VNB nfet_01v8 L=150000U W=650000U AS=113750000000P
++ AD=182000000000P PS=1000000U PD=1860000U
+.ENDS sky130_fd_sc_hd__o41ai_1
+
+.SUBCKT sky130_fd_sc_hd__a31o_2 VPB B1 A1 A2 A3 X VPWR VGND VNB
+M$1 X synth_2 VPWR VPB pfet_01v8_hvt L=150000U W=2000000U AS=395000000000P
++ AD=270000000000P PS=3790000U PD=2540000U
+M$3 synth_1 A3 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=135000000000P PS=1270000U PD=1270000U
+M$4 VPWR A2 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=165000000000P PS=1270000U PD=1330000U
+M$5 synth_1 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=165000000000P PS=1330000U PD=1330000U
+M$6 synth_2 B1 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=320000000000P PS=1330000U PD=2640000U
+M$7 X synth_2 VGND VNB nfet_01v8 L=150000U W=1300000U AS=256750000000P
++ AD=175500000000P PS=2740000U PD=1840000U
+M$9 synth_4 A3 VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=87750000000P PS=920000U PD=920000U
+M$10 synth_3 A2 synth_4 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=107250000000P PS=920000U PD=980000U
+M$11 synth_2 A1 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=107250000000P
++ AD=126750000000P PS=980000U PD=1040000U
+M$12 VGND B1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=126750000000P
++ AD=169000000000P PS=1040000U PD=1820000U
+.ENDS sky130_fd_sc_hd__a31o_2
+
+.SUBCKT sky130_fd_sc_hd__or4_1 VPB A B C D X VPWR VGND VNB
+M$1 synth_4 D synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=69300000000P PS=1360000U PD=750000U
+M$2 synth_3 C synth_4 VPB pfet_01v8_hvt L=150000U W=420000U AS=69300000000P
++ AD=44100000000P PS=750000U PD=630000U
+M$3 synth_2 B synth_3 VPB pfet_01v8_hvt L=150000U W=420000U AS=44100000000P
++ AD=69300000000P PS=630000U PD=750000U
+M$4 VPWR A synth_2 VPB pfet_01v8_hvt L=150000U W=420000U AS=69300000000P
++ AD=148250000000P PS=750000U PD=1340000U
+M$5 X synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=148250000000P
++ AD=270000000000P PS=1340000U PD=2540000U
+M$6 synth_1 D VGND VNB nfet_01v8 L=150000U W=420000U AS=109200000000P
++ AD=69300000000P PS=1360000U PD=750000U
+M$7 VGND C synth_1 VNB nfet_01v8 L=150000U W=420000U AS=69300000000P
++ AD=56700000000P PS=750000U PD=690000U
+M$8 synth_1 B VGND VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=56700000000P PS=690000U PD=690000U
+M$9 synth_1 A VGND VNB nfet_01v8 L=150000U W=420000U AS=101875000000P
++ AD=56700000000P PS=990000U PD=690000U
+M$10 X synth_1 VGND VNB nfet_01v8 L=150000U W=650000U AS=101875000000P
++ AD=175500000000P PS=990000U PD=1840000U
+.ENDS sky130_fd_sc_hd__or4_1
+
+.SUBCKT sky130_fd_sc_hd__a21boi_0 VPB B1_N A1 A2 VGND VPWR Y VNB
+M$1 synth_1 synth_2 Y VPB pfet_01v8_hvt L=150000U W=640000U AS=169600000000P
++ AD=89600000000P PS=1810000U PD=920000U
+M$2 VPWR A1 synth_1 VPB pfet_01v8_hvt L=150000U W=640000U AS=89600000000P
++ AD=89600000000P PS=920000U PD=920000U
+M$3 synth_1 A2 VPWR VPB pfet_01v8_hvt L=150000U W=640000U AS=89600000000P
++ AD=169600000000P PS=920000U PD=1810000U
+M$4 VPWR B1_N synth_2 VPB pfet_01v8_hvt L=150000U W=420000U AS=111300000000P
++ AD=111300000000P PS=1370000U PD=1370000U
+M$5 VGND B1_N synth_2 VNB nfet_01v8 L=150000U W=420000U AS=111300000000P
++ AD=130200000000P PS=1370000U PD=1040000U
+M$6 Y synth_2 VGND VNB nfet_01v8 L=150000U W=420000U AS=130200000000P
++ AD=111300000000P PS=1040000U PD=950000U
+M$7 synth_3 A1 Y VNB nfet_01v8 L=150000U W=420000U AS=111300000000P
++ AD=44100000000P PS=950000U PD=630000U
+M$8 VGND A2 synth_3 VNB nfet_01v8 L=150000U W=420000U AS=44100000000P
++ AD=111300000000P PS=630000U PD=1370000U
+.ENDS sky130_fd_sc_hd__a21boi_0
+
+.SUBCKT sky130_fd_sc_hd__and2_1 VPB A B X VPWR VGND VNB
+M$1 synth_1 A VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=117600000000P
++ AD=56700000000P PS=1400000U PD=690000U
+M$2 synth_1 B VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=166550000000P
++ AD=56700000000P PS=1390000U PD=690000U
+M$3 X synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=166550000000P
++ AD=475000000000P PS=1390000U PD=2950000U
+M$4 synth_2 A synth_1 VNB nfet_01v8 L=150000U W=420000U AS=117600000000P
++ AD=56700000000P PS=1400000U PD=690000U
+M$5 synth_2 B VGND VNB nfet_01v8 L=150000U W=420000U AS=111800000000P
++ AD=56700000000P PS=1040000U PD=690000U
+M$6 X synth_1 VGND VNB nfet_01v8 L=150000U W=650000U AS=111800000000P
++ AD=182000000000P PS=1040000U PD=1860000U
+.ENDS sky130_fd_sc_hd__and2_1
+
+.SUBCKT sky130_fd_sc_hd__a2bb2oi_1 VPB A1_N A2_N B2 B1 VGND Y VPWR VNB
+M$1 synth_1 synth_2 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=340000000000P
++ AD=135000000000P PS=2680000U PD=1270000U
+M$2 VPWR B2 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=135000000000P PS=1270000U PD=1270000U
+M$3 synth_1 B1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=260000000000P PS=1270000U PD=2520000U
+M$4 synth_3 A1_N VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=105000000000P PS=2520000U PD=1210000U
+M$5 synth_2 A2_N synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U
++ AS=105000000000P AD=260000000000P PS=1210000U PD=2520000U
+M$6 synth_2 A1_N VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$7 VGND A2_N synth_2 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=282750000000P PS=920000U PD=1520000U
+M$8 Y synth_2 VGND VNB nfet_01v8 L=150000U W=650000U AS=282750000000P
++ AD=87750000000P PS=1520000U PD=920000U
+M$9 synth_4 B2 Y VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=87750000000P PS=920000U PD=920000U
+M$10 VGND B1 synth_4 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+.ENDS sky130_fd_sc_hd__a2bb2oi_1
+
+.SUBCKT sky130_fd_sc_hd__o31ai_1 VPB A1 A2 A3 B1 VPWR VGND Y VNB
+M$1 synth_3 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$2 synth_2 A2 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=135000000000P PS=1270000U PD=1270000U
+M$3 Y A3 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=392500000000P PS=1270000U PD=1785000U
+M$4 VPWR B1 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=392500000000P
++ AD=300000000000P PS=1785000U PD=2600000U
+M$5 synth_1 A1 VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$6 VGND A2 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=87750000000P PS=920000U PD=920000U
+M$7 synth_1 A3 VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=198250000000P PS=920000U PD=1260000U
+M$8 Y B1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=198250000000P
++ AD=221000000000P PS=1260000U PD=1980000U
+.ENDS sky130_fd_sc_hd__o31ai_1
+
+.SUBCKT sky130_fd_sc_hd__o211ai_1 VPB A1 A2 B1 C1 Y VPWR VGND VNB
+M$1 synth_2 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=265000000000P
++ AD=105000000000P PS=2530000U PD=1210000U
+M$2 Y A2 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=105000000000P
++ AD=195000000000P PS=1210000U PD=1390000U
+M$3 VPWR B1 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=195000000000P
++ AD=195000000000P PS=1390000U PD=1390000U
+M$4 Y C1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=195000000000P
++ AD=635000000000P PS=1390000U PD=3270000U
+M$5 VGND A1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=172250000000P
++ AD=126750000000P PS=1830000U PD=1040000U
+M$6 synth_1 A2 VGND VNB nfet_01v8 L=150000U W=650000U AS=126750000000P
++ AD=126750000000P PS=1040000U PD=1040000U
+M$7 synth_3 B1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=126750000000P
++ AD=68250000000P PS=1040000U PD=860000U
+M$8 Y C1 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=68250000000P
++ AD=393250000000P PS=860000U PD=2510000U
+.ENDS sky130_fd_sc_hd__o211ai_1
+
+.SUBCKT sky130_fd_sc_hd__a221oi_1 VPB A2 A1 B1 B2 C1 VPWR VGND Y VNB
+M$1 synth_2 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=152500000000P PS=2520000U PD=1305000U
+M$2 VPWR A2 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=152500000000P
++ AD=305000000000P PS=1305000U PD=2610000U
+M$3 synth_1 C1 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$4 synth_2 B2 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=135000000000P PS=1270000U PD=1270000U
+M$5 synth_1 B1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=260000000000P PS=1270000U PD=2520000U
+M$6 synth_3 A1 Y VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=99125000000P PS=1820000U PD=955000U
+M$7 VGND A2 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=99125000000P
++ AD=198250000000P PS=955000U PD=1910000U
+M$8 VGND C1 Y VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=105625000000P PS=1820000U PD=975000U
+M$9 synth_4 B2 VGND VNB nfet_01v8 L=150000U W=650000U AS=105625000000P
++ AD=69875000000P PS=975000U PD=865000U
+M$10 Y B1 synth_4 VNB nfet_01v8 L=150000U W=650000U AS=69875000000P
++ AD=169000000000P PS=865000U PD=1820000U
+.ENDS sky130_fd_sc_hd__a221oi_1
+
+.SUBCKT sky130_fd_sc_hd__o221a_2 VGND C1 B1 B2 A2 A1 X VPWR VPB VNB
+M$1 VPWR C1 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=325000000000P
++ AD=165000000000P PS=2650000U PD=1330000U
+M$2 synth_4 B1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=112500000000P PS=1330000U PD=1225000U
+M$3 synth_1 B2 synth_4 VPB pfet_01v8_hvt L=150000U W=1000000U AS=112500000000P
++ AD=387500000000P PS=1225000U PD=1775000U
+M$4 synth_5 A2 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=387500000000P
++ AD=105000000000P PS=1775000U PD=1210000U
+M$5 VPWR A1 synth_5 VPB pfet_01v8_hvt L=150000U W=1000000U AS=105000000000P
++ AD=165000000000P PS=1210000U PD=1330000U
+M$6 X synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=2000000U AS=300000000000P
++ AD=395000000000P PS=2600000U PD=3790000U
+M$8 synth_3 A2 VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$9 VGND A1 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=87750000000P PS=920000U PD=920000U
+M$10 X synth_1 VGND VNB nfet_01v8 L=150000U W=1300000U AS=175500000000P
++ AD=256750000000P PS=1840000U PD=2740000U
+M$12 synth_2 C1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=237250000000P
++ AD=87750000000P PS=2030000U PD=920000U
+M$13 synth_3 B1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=87750000000P PS=920000U PD=920000U
+M$14 synth_2 B2 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+.ENDS sky130_fd_sc_hd__o221a_2
+
+.SUBCKT sky130_fd_sc_hd__a21o_1 VPB A1 A2 B1 VGND VPWR X VNB
+M$1 synth_1 B1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=137500000000P PS=2520000U PD=1275000U
+M$2 VPWR A1 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=137500000000P
++ AD=140000000000P PS=1275000U PD=1280000U
+M$3 synth_1 A2 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=140000000000P
++ AD=265000000000P PS=1280000U PD=2530000U
+M$4 VPWR synth_2 X VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=260000000000P PS=2520000U PD=2520000U
+M$5 VGND synth_2 X VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=256750000000P PS=1820000U PD=1440000U
+M$6 synth_2 B1 VGND VNB nfet_01v8 L=150000U W=650000U AS=256750000000P
++ AD=89375000000P PS=1440000U PD=925000U
+M$7 synth_3 A1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=89375000000P
++ AD=91000000000P PS=925000U PD=930000U
+M$8 VGND A2 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=91000000000P
++ AD=172250000000P PS=930000U PD=1830000U
+.ENDS sky130_fd_sc_hd__a21o_1
+
+.SUBCKT sky130_fd_sc_hd__a211oi_2 VGND Y C1 B1 A1 A2 VPWR VPB VNB
+M$1 synth_3 A1 VPWR VPB pfet_01v8_hvt L=150000U W=2000000U AS=405000000000P
++ AD=280000000000P PS=3810000U PD=2560000U
+M$3 synth_3 A2 VPWR VPB pfet_01v8_hvt L=150000U W=2000000U AS=280000000000P
++ AD=405000000000P PS=2560000U PD=3810000U
+M$5 Y C1 synth_2 VPB pfet_01v8_hvt L=150000U W=2000000U AS=405000000000P
++ AD=280000000000P PS=3810000U PD=2560000U
+M$7 synth_3 B1 synth_2 VPB pfet_01v8_hvt L=150000U W=2000000U AS=280000000000P
++ AD=405000000000P PS=2560000U PD=3810000U
+M$9 Y A1 synth_1 VNB nfet_01v8 L=150000U W=1300000U AS=263250000000P
++ AD=182000000000P PS=2760000U PD=1860000U
+M$11 VGND A2 synth_1 VNB nfet_01v8 L=150000U W=1300000U AS=182000000000P
++ AD=263250000000P PS=1860000U PD=2760000U
+M$13 Y C1 VGND VNB nfet_01v8 L=150000U W=1300000U AS=263250000000P
++ AD=182000000000P PS=2760000U PD=1860000U
+M$15 Y B1 VGND VNB nfet_01v8 L=150000U W=1300000U AS=182000000000P
++ AD=263250000000P PS=1860000U PD=2760000U
+.ENDS sky130_fd_sc_hd__a211oi_2
+
+.SUBCKT sky130_fd_sc_hd__o221ai_1 VPB C1 B1 A2 A1 B2 Y VPWR VGND VNB
+M$1 VPWR C1 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=280000000000P
++ AD=380000000000P PS=2560000U PD=1760000U
+M$2 synth_4 B1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=380000000000P
++ AD=120000000000P PS=1760000U PD=1240000U
+M$3 Y B2 synth_4 VPB pfet_01v8_hvt L=150000U W=1000000U AS=120000000000P
++ AD=225000000000P PS=1240000U PD=1450000U
+M$4 synth_3 A2 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=225000000000P
++ AD=105000000000P PS=1450000U PD=1210000U
+M$5 VPWR A1 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=105000000000P
++ AD=260000000000P PS=1210000U PD=2520000U
+M$6 synth_2 B1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=165200000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$7 synth_1 B2 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=117000000000P PS=920000U PD=1010000U
+M$8 VGND A2 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=117000000000P
++ AD=87750000000P PS=1010000U PD=920000U
+M$9 synth_1 A1 VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+M$10 synth_2 C1 Y VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=165400000000P PS=1820000U PD=1820000U
+.ENDS sky130_fd_sc_hd__o221ai_1
+
+.SUBCKT sky130_fd_sc_hd__nand3b_1 VPB A_N C B Y VGND VPWR VNB
+M$1 VPWR A_N synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=145750000000P PS=1360000U PD=1335000U
+M$2 Y C VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=145750000000P
++ AD=135000000000P PS=1335000U PD=1270000U
+M$3 VPWR B Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=192500000000P PS=1270000U PD=1385000U
+M$4 Y synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=192500000000P
++ AD=280000000000P PS=1385000U PD=2560000U
+M$5 synth_1 A_N VGND VNB nfet_01v8 L=150000U W=420000U AS=100250000000P
++ AD=109200000000P PS=985000U PD=1360000U
+M$6 synth_3 C VGND VNB nfet_01v8 L=150000U W=650000U AS=100250000000P
++ AD=87750000000P PS=985000U PD=920000U
+M$7 synth_2 B synth_3 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=125125000000P PS=920000U PD=1035000U
+M$8 Y synth_1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=125125000000P
++ AD=182000000000P PS=1035000U PD=1860000U
+.ENDS sky130_fd_sc_hd__nand3b_1
+
+.SUBCKT sky130_fd_sc_hd__nor2b_1 VPB A B_N Y VGND VPWR VNB
+M$1 VPWR B_N synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=157300000000P PS=1360000U PD=1390000U
+M$2 synth_2 A VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=157300000000P
++ AD=105000000000P PS=1390000U PD=1210000U
+M$3 Y synth_1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=105000000000P
++ AD=260000000000P PS=1210000U PD=2520000U
+M$4 VGND B_N synth_1 VNB nfet_01v8 L=150000U W=420000U AS=109200000000P
++ AD=100250000000P PS=1360000U PD=985000U
+M$5 Y A VGND VNB nfet_01v8 L=150000U W=650000U AS=100250000000P AD=87750000000P
++ PS=985000U PD=920000U
+M$6 VGND synth_1 Y VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+.ENDS sky130_fd_sc_hd__nor2b_1
+
+.SUBCKT sky130_fd_sc_hd__fa_1 VGND COUT CIN SUM A B VPWR VPB VNB
+M$1 VPWR synth_1 COUT VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=147850000000P PS=2520000U PD=1345000U
+M$2 synth_10 A VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=147850000000P
++ AD=63000000000P PS=1345000U PD=720000U
+M$3 synth_1 B synth_10 VPB pfet_01v8_hvt L=150000U W=420000U AS=63000000000P
++ AD=56700000000P PS=720000U PD=690000U
+M$4 synth_8 CIN synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=56700000000P
++ AD=56700000000P PS=690000U PD=690000U
+M$5 VPWR A synth_8 VPB pfet_01v8_hvt L=150000U W=420000U AS=56700000000P
++ AD=56700000000P PS=690000U PD=690000U
+M$6 synth_8 B VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=56700000000P
++ AD=109200000000P PS=690000U PD=1360000U
+M$7 synth_9 B VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=56700000000P PS=1360000U PD=690000U
+M$8 VPWR CIN synth_9 VPB pfet_01v8_hvt L=150000U W=420000U AS=56700000000P
++ AD=56700000000P PS=690000U PD=690000U
+M$9 synth_9 A VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=56700000000P
++ AD=61950000000P PS=690000U PD=715000U
+M$10 synth_4 synth_1 synth_9 VPB pfet_01v8_hvt L=150000U W=420000U
++ AS=61950000000P AD=69300000000P PS=715000U PD=750000U
+M$11 synth_11 CIN synth_4 VPB pfet_01v8_hvt L=150000U W=420000U AS=69300000000P
++ AD=44100000000P PS=750000U PD=630000U
+M$12 synth_12 B synth_11 VPB pfet_01v8_hvt L=150000U W=420000U AS=44100000000P
++ AD=69300000000P PS=630000U PD=750000U
+M$13 synth_12 A VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=147850000000P
++ AD=69300000000P PS=1345000U PD=750000U
+M$14 SUM synth_4 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=147850000000P
++ AD=260000000000P PS=1345000U PD=2520000U
+M$15 synth_5 A VGND VNB nfet_01v8 L=150000U W=420000U AS=102350000000P
++ AD=63000000000P PS=995000U PD=720000U
+M$16 synth_1 B synth_5 VNB nfet_01v8 L=150000U W=420000U AS=63000000000P
++ AD=56700000000P PS=720000U PD=690000U
+M$17 synth_2 CIN synth_1 VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=56700000000P PS=690000U PD=690000U
+M$18 VGND A synth_2 VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=56700000000P PS=690000U PD=690000U
+M$19 synth_2 B VGND VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=109200000000P PS=690000U PD=1360000U
+M$20 VGND synth_1 COUT VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=102350000000P PS=1820000U PD=995000U
+M$21 synth_3 B VGND VNB nfet_01v8 L=150000U W=420000U AS=109200000000P
++ AD=56700000000P PS=1360000U PD=690000U
+M$22 VGND CIN synth_3 VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=56700000000P PS=690000U PD=690000U
+M$23 synth_3 A VGND VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=61950000000P PS=690000U PD=715000U
+M$24 synth_4 synth_1 synth_3 VNB nfet_01v8 L=150000U W=420000U AS=61950000000P
++ AD=69300000000P PS=715000U PD=750000U
+M$25 synth_6 CIN synth_4 VNB nfet_01v8 L=150000U W=420000U AS=69300000000P
++ AD=44100000000P PS=750000U PD=630000U
+M$26 synth_7 B synth_6 VNB nfet_01v8 L=150000U W=420000U AS=44100000000P
++ AD=69300000000P PS=630000U PD=750000U
+M$27 VGND A synth_7 VNB nfet_01v8 L=150000U W=420000U AS=69300000000P
++ AD=102350000000P PS=750000U PD=995000U
+M$28 SUM synth_4 VGND VNB nfet_01v8 L=150000U W=650000U AS=102350000000P
++ AD=169000000000P PS=995000U PD=1820000U
+.ENDS sky130_fd_sc_hd__fa_1
+
+.SUBCKT sky130_fd_sc_hd__mux2i_1 VPB A0 A1 S Y VPWR VGND VNB
+M$1 VPWR S synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=290000000000P
++ AD=260000000000P PS=2580000U PD=2520000U
+M$2 Y A0 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=280000000000P
++ AD=152500000000P PS=2560000U PD=1305000U
+M$3 synth_5 A1 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=152500000000P
++ AD=197500000000P PS=1305000U PD=1395000U
+M$4 VPWR synth_1 synth_5 VPB pfet_01v8_hvt L=150000U W=1000000U
++ AS=197500000000P AD=300000000000P PS=1395000U PD=1600000U
+M$5 synth_3 S VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=300000000000P
++ AD=260000000000P PS=1600000U PD=2520000U
+M$6 VGND S synth_1 VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=169000000000P PS=1820000U PD=1820000U
+M$7 VGND synth_1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$8 synth_4 S VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+M$9 Y A0 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$10 synth_4 A1 Y VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=182000000000P PS=920000U PD=1860000U
+.ENDS sky130_fd_sc_hd__mux2i_1
+
+.SUBCKT sky130_fd_sc_hd__o21a_1 VPB B1 A2 A1 VPWR X VGND VNB
+M$1 VPWR synth_2 X VPB pfet_01v8_hvt L=150000U W=1000000U AS=280000000000P
++ AD=327500000000P PS=2560000U PD=1655000U
+M$2 synth_2 B1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=327500000000P
++ AD=195000000000P PS=1655000U PD=1390000U
+M$3 synth_3 A2 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=195000000000P
++ AD=152500000000P PS=1390000U PD=1305000U
+M$4 VPWR A1 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=152500000000P
++ AD=260000000000P PS=1305000U PD=2520000U
+M$5 synth_1 B1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=100750000000P PS=1820000U PD=960000U
+M$6 VGND A2 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=100750000000P
++ AD=87750000000P PS=960000U PD=920000U
+M$7 synth_1 A1 VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+M$8 VGND synth_2 X VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=169000000000P PS=1820000U PD=1820000U
+.ENDS sky130_fd_sc_hd__o21a_1
+
+.SUBCKT sky130_fd_sc_hd__o21ba_2 VPB B1_N A1 A2 VPWR VGND X VNB
+M$1 VPWR B1_N synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=145750000000P PS=1360000U PD=1335000U
+M$2 X synth_2 VPWR VPB pfet_01v8_hvt L=150000U W=2000000U AS=280750000000P
++ AD=530000000000P PS=2605000U PD=3060000U
+M$4 synth_2 synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U
++ AS=395000000000P AD=165000000000P PS=1790000U PD=1330000U
+M$5 synth_4 A2 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=105000000000P PS=1330000U PD=1210000U
+M$6 VPWR A1 synth_4 VPB pfet_01v8_hvt L=150000U W=1000000U AS=105000000000P
++ AD=280000000000P PS=1210000U PD=2560000U
+M$7 synth_3 synth_1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=105625000000P PS=1820000U PD=975000U
+M$8 VGND A2 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=105625000000P
++ AD=87750000000P PS=975000U PD=920000U
+M$9 synth_3 A1 VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+M$10 synth_1 B1_N VGND VNB nfet_01v8 L=150000U W=420000U AS=97000000000P
++ AD=109200000000P PS=975000U PD=1360000U
+M$11 X synth_2 VGND VNB nfet_01v8 L=150000U W=1300000U AS=184750000000P
++ AD=256750000000P PS=1895000U PD=2740000U
+.ENDS sky130_fd_sc_hd__o21ba_2
+
+.SUBCKT sky130_fd_sc_hd__a211oi_1 VPB A2 A1 C1 B1 VGND Y VPWR VNB
+M$1 VPWR A2 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=265000000000P
++ AD=140000000000P PS=2530000U PD=1280000U
+M$2 synth_1 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=140000000000P
++ AD=140000000000P PS=1280000U PD=1280000U
+M$3 synth_2 B1 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=140000000000P
++ AD=155000000000P PS=1280000U PD=1310000U
+M$4 Y C1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=155000000000P
++ AD=265000000000P PS=1310000U PD=2530000U
+M$5 synth_3 A2 VGND VNB nfet_01v8 L=150000U W=650000U AS=266500000000P
++ AD=91000000000P PS=2120000U PD=930000U
+M$6 Y A1 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=91000000000P
++ AD=91000000000P PS=930000U PD=930000U
+M$7 VGND B1 Y VNB nfet_01v8 L=150000U W=650000U AS=91000000000P
++ AD=100750000000P PS=930000U PD=960000U
+M$8 Y C1 VGND VNB nfet_01v8 L=150000U W=650000U AS=100750000000P
++ AD=172250000000P PS=960000U PD=1830000U
+.ENDS sky130_fd_sc_hd__a211oi_1
+
+.SUBCKT sky130_fd_sc_hd__a211o_1 VPB B1 C1 A1 A2 VPWR X VGND VNB
+M$1 VPWR A2 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=265000000000P
++ AD=140000000000P PS=2530000U PD=1280000U
+M$2 synth_2 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=140000000000P
++ AD=140000000000P PS=1280000U PD=1280000U
+M$3 synth_3 B1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=140000000000P
++ AD=155000000000P PS=1280000U PD=1310000U
+M$4 synth_1 C1 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=155000000000P
++ AD=265000000000P PS=1310000U PD=2530000U
+M$5 VPWR synth_1 X VPB pfet_01v8_hvt L=150000U W=1000000U AS=265000000000P
++ AD=265000000000P PS=2530000U PD=2530000U
+M$6 VGND synth_1 X VNB nfet_01v8 L=150000U W=650000U AS=172250000000P
++ AD=260000000000P PS=1830000U PD=1450000U
+M$7 synth_4 A2 VGND VNB nfet_01v8 L=150000U W=650000U AS=260000000000P
++ AD=91000000000P PS=1450000U PD=930000U
+M$8 synth_1 A1 synth_4 VNB nfet_01v8 L=150000U W=650000U AS=91000000000P
++ AD=91000000000P PS=930000U PD=930000U
+M$9 VGND B1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=91000000000P
++ AD=100750000000P PS=930000U PD=960000U
+M$10 synth_1 C1 VGND VNB nfet_01v8 L=150000U W=650000U AS=100750000000P
++ AD=172250000000P PS=960000U PD=1830000U
+.ENDS sky130_fd_sc_hd__a211o_1
+
+.SUBCKT sky130_fd_sc_hd__o311a_1 VGND X A1 A2 A3 B1 C1 VPWR VPB VNB
+M$1 VPWR synth_2 X VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=312500000000P PS=2520000U PD=1625000U
+M$2 synth_4 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=312500000000P
++ AD=180000000000P PS=1625000U PD=1360000U
+M$3 synth_5 A2 synth_4 VPB pfet_01v8_hvt L=150000U W=1000000U AS=180000000000P
++ AD=210000000000P PS=1360000U PD=1420000U
+M$4 synth_2 A3 synth_5 VPB pfet_01v8_hvt L=150000U W=1000000U AS=210000000000P
++ AD=137500000000P PS=1420000U PD=1275000U
+M$5 VPWR B1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=137500000000P
++ AD=150000000000P PS=1275000U PD=1300000U
+M$6 synth_2 C1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=150000000000P
++ AD=260000000000P PS=1300000U PD=2520000U
+M$7 VGND synth_2 X VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=203125000000P PS=1820000U PD=1275000U
+M$8 synth_1 A1 VGND VNB nfet_01v8 L=150000U W=650000U AS=203125000000P
++ AD=117000000000P PS=1275000U PD=1010000U
+M$9 VGND A2 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=117000000000P
++ AD=136500000000P PS=1010000U PD=1070000U
+M$10 synth_1 A3 VGND VNB nfet_01v8 L=150000U W=650000U AS=136500000000P
++ AD=118625000000P PS=1070000U PD=1015000U
+M$11 synth_3 B1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=118625000000P
++ AD=68250000000P PS=1015000U PD=860000U
+M$12 synth_2 C1 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=68250000000P
++ AD=169000000000P PS=860000U PD=1820000U
+.ENDS sky130_fd_sc_hd__o311a_1
+
+.SUBCKT sky130_fd_sc_hd__a31o_1 VPB A3 A2 A1 B1 X VPWR VGND VNB
+M$1 VPWR synth_2 X VPB pfet_01v8_hvt L=150000U W=1000000U AS=265000000000P
++ AD=172500000000P PS=2530000U PD=1345000U
+M$2 synth_1 A3 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=172500000000P
++ AD=160000000000P PS=1345000U PD=1320000U
+M$3 VPWR A2 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=160000000000P
++ AD=165000000000P PS=1320000U PD=1330000U
+M$4 synth_1 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=165000000000P PS=1330000U PD=1330000U
+M$5 synth_2 B1 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=320000000000P PS=1330000U PD=2640000U
+M$6 VGND synth_2 X VNB nfet_01v8 L=150000U W=650000U AS=172250000000P
++ AD=112125000000P PS=1830000U PD=995000U
+M$7 synth_4 A3 VGND VNB nfet_01v8 L=150000U W=650000U AS=112125000000P
++ AD=104000000000P PS=995000U PD=970000U
+M$8 synth_3 A2 synth_4 VNB nfet_01v8 L=150000U W=650000U AS=104000000000P
++ AD=107250000000P PS=970000U PD=980000U
+M$9 synth_2 A1 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=107250000000P
++ AD=107250000000P PS=980000U PD=980000U
+M$10 VGND B1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=107250000000P
++ AD=208000000000P PS=980000U PD=1940000U
+.ENDS sky130_fd_sc_hd__a31o_1
+
+.SUBCKT sky130_fd_sc_hd__a41oi_1 VPB A1 A2 A3 A4 B1 VPWR Y VGND VNB
+M$1 synth_1 B1 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=212500000000P PS=2520000U PD=1425000U
+M$2 VPWR A4 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=212500000000P
++ AD=205000000000P PS=1425000U PD=1410000U
+M$3 synth_1 A3 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=205000000000P
++ AD=155000000000P PS=1410000U PD=1310000U
+M$4 VPWR A2 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=155000000000P
++ AD=212500000000P PS=1310000U PD=1425000U
+M$5 synth_1 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=212500000000P
++ AD=370000000000P PS=1425000U PD=2740000U
+M$6 Y B1 VGND VNB nfet_01v8 L=150000U W=650000U AS=163425000000P
++ AD=169000000000P PS=1175000U PD=1820000U
+M$7 synth_4 A4 VGND VNB nfet_01v8 L=150000U W=650000U AS=163425000000P
++ AD=113750000000P PS=1175000U PD=1000000U
+M$8 synth_3 A3 synth_4 VNB nfet_01v8 L=150000U W=650000U AS=113750000000P
++ AD=100750000000P PS=1000000U PD=960000U
+M$9 synth_2 A2 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=100750000000P
++ AD=138125000000P PS=960000U PD=1075000U
+M$10 Y A1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=138125000000P
++ AD=240500000000P PS=1075000U PD=2040000U
+.ENDS sky130_fd_sc_hd__a41oi_1
+
+.SUBCKT sky130_fd_sc_hd__or3_1 VPB A B C X VPWR VGND VNB
+M$1 synth_3 C synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=44100000000P PS=1360000U PD=630000U
+M$2 synth_2 B synth_3 VPB pfet_01v8_hvt L=150000U W=420000U AS=44100000000P
++ AD=69300000000P PS=630000U PD=750000U
+M$3 VPWR A synth_2 VPB pfet_01v8_hvt L=150000U W=420000U AS=69300000000P
++ AD=148250000000P PS=750000U PD=1340000U
+M$4 X synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=148250000000P
++ AD=280000000000P PS=1340000U PD=2560000U
+M$5 VGND C synth_1 VNB nfet_01v8 L=150000U W=420000U AS=109200000000P
++ AD=56700000000P PS=1360000U PD=690000U
+M$6 synth_1 B VGND VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=56700000000P PS=690000U PD=690000U
+M$7 synth_1 A VGND VNB nfet_01v8 L=150000U W=420000U AS=101875000000P
++ AD=56700000000P PS=990000U PD=690000U
+M$8 X synth_1 VGND VNB nfet_01v8 L=150000U W=650000U AS=101875000000P
++ AD=182000000000P PS=990000U PD=1860000U
+.ENDS sky130_fd_sc_hd__or3_1
+
+.SUBCKT sky130_fd_sc_hd__nand2b_1 VPB B A_N Y VGND VPWR VNB
+M$1 VPWR A_N synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=145750000000P PS=1360000U PD=1335000U
+M$2 Y B VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=145750000000P
++ AD=135000000000P PS=1335000U PD=1270000U
+M$3 VPWR synth_1 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=265000000000P PS=1270000U PD=2530000U
+M$4 synth_1 A_N VGND VNB nfet_01v8 L=150000U W=420000U AS=100250000000P
++ AD=109200000000P PS=985000U PD=1360000U
+M$5 synth_2 B VGND VNB nfet_01v8 L=150000U W=650000U AS=100250000000P
++ AD=87750000000P PS=985000U PD=920000U
+M$6 Y synth_1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+.ENDS sky130_fd_sc_hd__nand2b_1
+
+.SUBCKT sky130_fd_sc_hd__nand2b_4 VGND B Y A_N VPWR VPB VNB
+M$1 Y synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=4000000U AS=665000000000P
++ AD=547500000000P PS=6330000U PD=5095000U
+M$5 Y B VPWR VPB pfet_01v8_hvt L=150000U W=4000000U AS=547500000000P
++ AD=795000000000P PS=5095000U PD=6590000U
+M$9 VPWR A_N synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=260000000000P PS=2520000U PD=2520000U
+M$10 Y synth_1 synth_2 VNB nfet_01v8 L=150000U W=2600000U AS=432250000000P
++ AD=355875000000P PS=4580000U PD=3695000U
+M$14 VGND B synth_2 VNB nfet_01v8 L=150000U W=2600000U AS=355875000000P
++ AD=516750000000P PS=3695000U PD=4840000U
+M$18 VGND A_N synth_1 VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=169000000000P PS=1820000U PD=1820000U
+.ENDS sky130_fd_sc_hd__nand2b_4
+
+.SUBCKT sky130_fd_sc_hd__a31oi_1 VPB A3 A2 A1 B1 VGND VPWR Y VNB
+M$1 synth_1 A3 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$2 VPWR A2 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=152500000000P PS=1270000U PD=1305000U
+M$3 synth_1 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=152500000000P
++ AD=162500000000P PS=1305000U PD=1325000U
+M$4 Y B1 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=162500000000P
++ AD=270000000000P PS=1325000U PD=2540000U
+M$5 synth_3 A3 VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=68250000000P PS=1820000U PD=860000U
+M$6 synth_2 A2 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=68250000000P
++ AD=118625000000P PS=860000U PD=1015000U
+M$7 Y A1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=118625000000P
++ AD=105625000000P PS=1015000U PD=975000U
+M$8 VGND B1 Y VNB nfet_01v8 L=150000U W=650000U AS=105625000000P
++ AD=175500000000P PS=975000U PD=1840000U
+.ENDS sky130_fd_sc_hd__a31oi_1
+
+.SUBCKT sky130_fd_sc_hd__a21oi_1 VPB B1 A1 A2 VGND VPWR Y VNB
+M$1 synth_1 B1 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=265000000000P
++ AD=140000000000P PS=2530000U PD=1280000U
+M$2 VPWR A1 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=140000000000P
++ AD=147500000000P PS=1280000U PD=1295000U
+M$3 synth_1 A2 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=147500000000P
++ AD=265000000000P PS=1295000U PD=2530000U
+M$4 Y B1 VGND VNB nfet_01v8 L=150000U W=650000U AS=172250000000P
++ AD=91000000000P PS=1830000U PD=930000U
+M$5 synth_2 A1 Y VNB nfet_01v8 L=150000U W=650000U AS=91000000000P
++ AD=95875000000P PS=930000U PD=945000U
+M$6 VGND A2 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=95875000000P
++ AD=172250000000P PS=945000U PD=1830000U
+.ENDS sky130_fd_sc_hd__a21oi_1
+
+.SUBCKT sky130_fd_sc_hd__a2111o_1 VGND X A1 D1 C1 B1 A2 VPWR VPB VNB
+M$1 synth_4 D1 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=385000000000P
++ AD=125000000000P PS=2770000U PD=1250000U
+M$2 synth_5 C1 synth_4 VPB pfet_01v8_hvt L=150000U W=1000000U AS=125000000000P
++ AD=180000000000P PS=1250000U PD=1360000U
+M$3 synth_3 B1 synth_5 VPB pfet_01v8_hvt L=150000U W=1000000U AS=180000000000P
++ AD=280000000000P PS=1360000U PD=1560000U
+M$4 VPWR A1 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=280000000000P
++ AD=135000000000P PS=1560000U PD=1270000U
+M$5 synth_3 A2 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=290000000000P PS=1270000U PD=2580000U
+M$6 VPWR synth_1 X VPB pfet_01v8_hvt L=150000U W=1000000U AS=290000000000P
++ AD=265000000000P PS=2580000U PD=2530000U
+M$7 VGND synth_1 X VNB nfet_01v8 L=150000U W=650000U AS=214500000000P
++ AD=274625000000P PS=1960000U PD=1495000U
+M$8 synth_1 D1 VGND VNB nfet_01v8 L=150000U W=650000U AS=274625000000P
++ AD=100750000000P PS=1495000U PD=960000U
+M$9 VGND C1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=100750000000P
++ AD=117000000000P PS=960000U PD=1010000U
+M$10 synth_1 B1 VGND VNB nfet_01v8 L=150000U W=650000U AS=117000000000P
++ AD=185250000000P PS=1010000U PD=1220000U
+M$11 synth_2 A1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=185250000000P
++ AD=82875000000P PS=1220000U PD=905000U
+M$12 VGND A2 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=82875000000P
++ AD=188500000000P PS=905000U PD=1880000U
+.ENDS sky130_fd_sc_hd__a2111o_1
+
+.SUBCKT sky130_fd_sc_hd__a2111oi_0 VPB D1 C1 B1 A1 A2 VGND VPWR Y VNB
+M$1 synth_3 D1 Y VPB pfet_01v8_hvt L=150000U W=640000U AS=188800000000P
++ AD=67200000000P PS=1870000U PD=850000U
+M$2 synth_2 C1 synth_3 VPB pfet_01v8_hvt L=150000U W=640000U AS=67200000000P
++ AD=67200000000P PS=850000U PD=850000U
+M$3 synth_1 B1 synth_2 VPB pfet_01v8_hvt L=150000U W=640000U AS=67200000000P
++ AD=89600000000P PS=850000U PD=920000U
+M$4 VPWR A1 synth_1 VPB pfet_01v8_hvt L=150000U W=640000U AS=89600000000P
++ AD=121600000000P PS=920000U PD=1020000U
+M$5 synth_1 A2 VPWR VPB pfet_01v8_hvt L=150000U W=640000U AS=121600000000P
++ AD=195200000000P PS=1020000U PD=1890000U
+M$6 Y D1 VGND VNB nfet_01v8 L=150000U W=420000U AS=126000000000P
++ AD=58800000000P PS=1440000U PD=700000U
+M$7 VGND C1 Y VNB nfet_01v8 L=150000U W=420000U AS=58800000000P AD=73500000000P
++ PS=700000U PD=770000U
+M$8 Y B1 VGND VNB nfet_01v8 L=150000U W=420000U AS=73500000000P AD=58800000000P
++ PS=770000U PD=700000U
+M$9 synth_4 A1 Y VNB nfet_01v8 L=150000U W=420000U AS=58800000000P
++ AD=44100000000P PS=700000U PD=630000U
+M$10 VGND A2 synth_4 VNB nfet_01v8 L=150000U W=420000U AS=44100000000P
++ AD=119700000000P PS=630000U PD=1410000U
+.ENDS sky130_fd_sc_hd__a2111oi_0
+
+.SUBCKT sky130_fd_sc_hd__clkinv_2 VPB A VPWR VGND VNB
+M$1 VPWR A Y VPB pfet_01v8_hvt L=150000U W=3000000U AS=545000000000P
++ AD=545000000000P PS=5090000U PD=5090000U
+M$4 Y A VGND VNB nfet_01v8 L=150000U W=840000U AS=170100000000P
++ AD=168000000000P PS=2070000U PD=2060000U
+.ENDS sky130_fd_sc_hd__clkinv_2
+
+.SUBCKT sky130_fd_sc_hd__inv_2 VPB A VGND VPWR Y VNB
+M$1 Y A VPWR VPB pfet_01v8_hvt L=150000U W=2000000U AS=395000000000P
++ AD=395000000000P PS=3790000U PD=3790000U
+M$3 Y A VGND VNB nfet_01v8 L=150000U W=1300000U AS=256750000000P
++ AD=256750000000P PS=2740000U PD=2740000U
+.ENDS sky130_fd_sc_hd__inv_2
+
+.SUBCKT sky130_fd_sc_hd__o21ai_0 VPB A1 A2 B1 VPWR Y VGND VNB
+M$1 synth_2 A1 VPWR VPB pfet_01v8_hvt L=150000U W=640000U AS=169600000000P
++ AD=76800000000P PS=1810000U PD=880000U
+M$2 Y A2 synth_2 VPB pfet_01v8_hvt L=150000U W=640000U AS=76800000000P
++ AD=89600000000P PS=880000U PD=920000U
+M$3 VPWR B1 Y VPB pfet_01v8_hvt L=150000U W=640000U AS=89600000000P
++ AD=182400000000P PS=920000U PD=1850000U
+M$4 VGND A1 synth_1 VNB nfet_01v8 L=150000U W=420000U AS=111300000000P
++ AD=58800000000P PS=1370000U PD=700000U
+M$5 synth_1 A2 VGND VNB nfet_01v8 L=150000U W=420000U AS=58800000000P
++ AD=58800000000P PS=700000U PD=700000U
+M$6 Y B1 synth_1 VNB nfet_01v8 L=150000U W=420000U AS=58800000000P
++ AD=111300000000P PS=700000U PD=1370000U
+.ENDS sky130_fd_sc_hd__o21ai_0
+
+.SUBCKT sky130_fd_sc_hd__nor3_2 VPB A B C Y VGND VPWR VNB
+M$1 Y C synth_2 VPB pfet_01v8_hvt L=150000U W=2000000U AS=395000000000P
++ AD=395000000000P PS=3790000U PD=3790000U
+M$3 VPWR A synth_1 VPB pfet_01v8_hvt L=150000U W=2000000U AS=415000000000P
++ AD=270000000000P PS=3830000U PD=2540000U
+M$5 synth_2 B synth_1 VPB pfet_01v8_hvt L=150000U W=2000000U AS=270000000000P
++ AD=415000000000P PS=2540000U PD=3830000U
+M$7 Y C VGND VNB nfet_01v8 L=150000U W=1300000U AS=256750000000P
++ AD=256750000000P PS=2740000U PD=2740000U
+M$9 Y A VGND VNB nfet_01v8 L=150000U W=1300000U AS=266500000000P
++ AD=175500000000P PS=2770000U PD=1840000U
+M$11 Y B VGND VNB nfet_01v8 L=150000U W=1300000U AS=175500000000P
++ AD=256750000000P PS=1840000U PD=2740000U
+.ENDS sky130_fd_sc_hd__nor3_2
+
+.SUBCKT sky130_fd_sc_hd__nor4_2 VGND Y A B C D VPWR VPB VNB
+M$1 synth_2 C synth_3 VPB pfet_01v8_hvt L=150000U W=2000000U AS=415000000000P
++ AD=270000000000P PS=3830000U PD=2540000U
+M$3 Y D synth_3 VPB pfet_01v8_hvt L=150000U W=2000000U AS=270000000000P
++ AD=395000000000P PS=2540000U PD=3790000U
+M$5 VPWR A synth_1 VPB pfet_01v8_hvt L=150000U W=2000000U AS=415000000000P
++ AD=270000000000P PS=3830000U PD=2540000U
+M$7 synth_2 B synth_1 VPB pfet_01v8_hvt L=150000U W=2000000U AS=270000000000P
++ AD=415000000000P PS=2540000U PD=3830000U
+M$9 Y C VGND VNB nfet_01v8 L=150000U W=1300000U AS=269750000000P
++ AD=175500000000P PS=2780000U PD=1840000U
+M$11 Y D VGND VNB nfet_01v8 L=150000U W=1300000U AS=175500000000P
++ AD=256750000000P PS=1840000U PD=2740000U
+M$13 Y A VGND VNB nfet_01v8 L=150000U W=1300000U AS=269750000000P
++ AD=175500000000P PS=2780000U PD=1840000U
+M$15 Y B VGND VNB nfet_01v8 L=150000U W=1300000U AS=175500000000P
++ AD=269750000000P PS=1840000U PD=2780000U
+.ENDS sky130_fd_sc_hd__nor4_2
+
+.SUBCKT sky130_fd_sc_hd__clkbuf_8 VGND A VPWR VPB VNB
+M$1 synth_1 A VPWR VPB pfet_01v8_hvt L=150000U W=2000000U AS=405000000000P
++ AD=280000000000P PS=3810000U PD=2560000U
+M$3 X synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=8000000U AS=1.12e+12P
++ AD=1.245e+12P PS=10240000U PD=11490000U
+M$11 synth_1 A VGND VNB nfet_01v8 L=150000U W=840000U AS=170100000000P
++ AD=117600000000P PS=2070000U PD=1400000U
+M$13 X synth_1 VGND VNB nfet_01v8 L=150000U W=3360000U AS=470400000000P
++ AD=525000000000P PS=5600000U PD=6280000U
+.ENDS sky130_fd_sc_hd__clkbuf_8
+
+.SUBCKT sky130_fd_sc_hd__buf_4 VPB A VPWR VGND X VNB
+M$1 VPWR A synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$2 X synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=4000000U AS=540000000000P
++ AD=665000000000P PS=5080000U PD=6330000U
+M$6 VGND A synth_1 VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$7 X synth_1 VGND VNB nfet_01v8 L=150000U W=2600000U AS=351000000000P
++ AD=432250000000P PS=3680000U PD=4580000U
+.ENDS sky130_fd_sc_hd__buf_4
+
+.SUBCKT sky130_fd_sc_hd__inv_1 VPB A VPWR VGND Y VNB
+M$1 Y A VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=260000000000P PS=2520000U PD=2520000U
+M$2 Y A VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=169000000000P PS=1820000U PD=1820000U
+.ENDS sky130_fd_sc_hd__inv_1
+
+.SUBCKT sky130_fd_sc_hd__or2_2 VPB A B X VPWR VGND VNB
+M$1 synth_2 B synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=44100000000P PS=1360000U PD=630000U
+M$2 VPWR A synth_2 VPB pfet_01v8_hvt L=150000U W=420000U AS=44100000000P
++ AD=155750000000P PS=630000U PD=1355000U
+M$3 X synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=2000000U AS=290750000000P
++ AD=395000000000P PS=2625000U PD=3790000U
+M$5 synth_1 B VGND VNB nfet_01v8 L=150000U W=420000U AS=109200000000P
++ AD=56700000000P PS=1360000U PD=690000U
+M$6 VGND A synth_1 VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=106750000000P PS=690000U PD=1005000U
+M$7 X synth_1 VGND VNB nfet_01v8 L=150000U W=1300000U AS=194500000000P
++ AD=256750000000P PS=1925000U PD=2740000U
+.ENDS sky130_fd_sc_hd__or2_2
+
+.SUBCKT sky130_fd_sc_hd__nor3b_1 VPB B A C_N Y VGND VPWR VNB
+M$1 synth_1 C_N VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=145750000000P
++ AD=109200000000P PS=1335000U PD=1360000U
+M$2 synth_3 synth_1 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=320000000000P
++ AD=135000000000P PS=2640000U PD=1270000U
+M$3 synth_2 B synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=135000000000P PS=1270000U PD=1270000U
+M$4 VPWR A synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=145750000000P PS=1270000U PD=1335000U
+M$5 VGND synth_1 Y VNB nfet_01v8 L=150000U W=650000U AS=221000000000P
++ AD=87750000000P PS=1980000U PD=920000U
+M$6 Y B VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P AD=87750000000P
++ PS=920000U PD=920000U
+M$7 VGND A Y VNB nfet_01v8 L=150000U W=650000U AS=87750000000P AD=100250000000P
++ PS=920000U PD=985000U
+M$8 synth_1 C_N VGND VNB nfet_01v8 L=150000U W=420000U AS=100250000000P
++ AD=109200000000P PS=985000U PD=1360000U
+.ENDS sky130_fd_sc_hd__nor3b_1
+
+.SUBCKT sky130_fd_sc_hd__xnor2_4 VGND B A Y VPWR VPB VNB
+M$1 VPWR A synth_4 VPB pfet_01v8_hvt L=150000U W=4000000U AS=665000000000P
++ AD=540000000000P PS=6330000U PD=5080000U
+M$5 Y B synth_4 VPB pfet_01v8_hvt L=150000U W=4000000U AS=540000000000P
++ AD=665000000000P PS=5080000U PD=6330000U
+M$9 VPWR synth_2 Y VPB pfet_01v8_hvt L=150000U W=4000000U AS=685000000000P
++ AD=685000000000P PS=6370000U PD=6370000U
+M$13 VPWR B synth_2 VPB pfet_01v8_hvt L=150000U W=4000000U AS=685000000000P
++ AD=540000000000P PS=6370000U PD=5080000U
+M$17 VPWR A synth_2 VPB pfet_01v8_hvt L=150000U W=4000000U AS=540000000000P
++ AD=665000000000P PS=5080000U PD=6330000U
+M$21 Y synth_2 synth_3 VNB nfet_01v8 L=150000U W=2600000U AS=432250000000P
++ AD=445250000000P PS=4580000U PD=4620000U
+M$25 synth_3 A VGND VNB nfet_01v8 L=150000U W=2600000U AS=432250000000P
++ AD=351000000000P PS=4580000U PD=3680000U
+M$29 synth_3 B VGND VNB nfet_01v8 L=150000U W=2600000U AS=351000000000P
++ AD=432250000000P PS=3680000U PD=4580000U
+M$33 synth_2 B synth_1 VNB nfet_01v8 L=150000U W=2600000U AS=445250000000P
++ AD=351000000000P PS=4620000U PD=3680000U
+M$37 VGND A synth_1 VNB nfet_01v8 L=150000U W=2600000U AS=351000000000P
++ AD=432250000000P PS=3680000U PD=4580000U
+.ENDS sky130_fd_sc_hd__xnor2_4
+
+.SUBCKT sky130_fd_sc_hd__o311ai_1 VPB C1 B1 A3 A2 A1 Y VPWR VGND VNB
+M$1 synth_3 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=280000000000P
++ AD=135000000000P PS=2560000U PD=1270000U
+M$2 synth_2 A2 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=135000000000P PS=1270000U PD=1270000U
+M$3 Y A3 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=225000000000P PS=1270000U PD=1450000U
+M$4 VPWR B1 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=225000000000P
++ AD=185000000000P PS=1450000U PD=1370000U
+M$5 Y C1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=185000000000P
++ AD=310000000000P PS=1370000U PD=2620000U
+M$6 synth_1 A1 VGND VNB nfet_01v8 L=150000U W=650000U AS=182000000000P
++ AD=87750000000P PS=1860000U PD=920000U
+M$7 VGND A2 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=87750000000P PS=920000U PD=920000U
+M$8 synth_1 A3 VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=198250000000P PS=920000U PD=1260000U
+M$9 synth_4 B1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=198250000000P
++ AD=68250000000P PS=1260000U PD=860000U
+M$10 Y C1 synth_4 VNB nfet_01v8 L=150000U W=650000U AS=68250000000P
++ AD=182000000000P PS=860000U PD=1860000U
+.ENDS sky130_fd_sc_hd__o311ai_1
+
+.SUBCKT sky130_fd_sc_hd__nor3_1 VPB A B C Y VGND VPWR VNB
+M$1 synth_2 C Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$2 synth_1 B synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=135000000000P PS=1270000U PD=1270000U
+M$3 VPWR A synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=260000000000P PS=1270000U PD=2520000U
+M$4 VGND C Y VNB nfet_01v8 L=150000U W=650000U AS=169000000000P AD=87750000000P
++ PS=1820000U PD=920000U
+M$5 Y B VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P AD=87750000000P
++ PS=920000U PD=920000U
+M$6 VGND A Y VNB nfet_01v8 L=150000U W=650000U AS=87750000000P AD=169000000000P
++ PS=920000U PD=1820000U
+.ENDS sky130_fd_sc_hd__nor3_1
+
+.SUBCKT sky130_fd_sc_hd__o31a_1 VPB A1 A2 A3 B1 X VGND VPWR VNB
+M$1 VPWR synth_2 X VPB pfet_01v8_hvt L=150000U W=1000000U AS=360000000000P
++ AD=195000000000P PS=2720000U PD=1390000U
+M$2 synth_4 A1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=195000000000P
++ AD=135000000000P PS=1390000U PD=1270000U
+M$3 synth_3 A2 synth_4 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=165000000000P PS=1270000U PD=1330000U
+M$4 synth_2 A3 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=212500000000P PS=1330000U PD=1425000U
+M$5 VPWR B1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=212500000000P
++ AD=345000000000P PS=1425000U PD=2690000U
+M$6 VGND synth_2 X VNB nfet_01v8 L=150000U W=650000U AS=234000000000P
++ AD=126750000000P PS=2020000U PD=1040000U
+M$7 synth_1 A1 VGND VNB nfet_01v8 L=150000U W=650000U AS=126750000000P
++ AD=87750000000P PS=1040000U PD=920000U
+M$8 VGND A2 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=107250000000P PS=920000U PD=980000U
+M$9 synth_1 A3 VGND VNB nfet_01v8 L=150000U W=650000U AS=107250000000P
++ AD=107250000000P PS=980000U PD=980000U
+M$10 synth_2 B1 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=107250000000P
++ AD=201500000000P PS=980000U PD=1920000U
+.ENDS sky130_fd_sc_hd__o31a_1
+
+.SUBCKT sky130_fd_sc_hd__clkbuf_1 VPB A VGND VPWR VNB
+M$1 VPWR synth_1 X VPB pfet_01v8_hvt L=150000U W=790000U AS=205400000000P
++ AD=114550000000P PS=2100000U PD=1080000U
+M$2 synth_1 A VPWR VPB pfet_01v8_hvt L=150000U W=790000U AS=114550000000P
++ AD=205400000000P PS=1080000U PD=2100000U
+M$3 VGND synth_1 X VNB nfet_01v8 L=150000U W=520000U AS=135200000000P
++ AD=75400000000P PS=1560000U PD=810000U
+M$4 synth_1 A VGND VNB nfet_01v8 L=150000U W=520000U AS=75400000000P
++ AD=135200000000P PS=810000U PD=1560000U
+.ENDS sky130_fd_sc_hd__clkbuf_1
+
+.SUBCKT sky130_fd_sc_hd__nand4_1 VPB C A B D VPWR Y VGND VNB
+M$1 Y D VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$2 VPWR C Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=135000000000P PS=1270000U PD=1270000U
+M$3 Y B VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=165000000000P PS=1270000U PD=1330000U
+M$4 VPWR A Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=300000000000P PS=1330000U PD=2600000U
+M$5 synth_3 D VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$6 synth_2 C synth_3 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=87750000000P PS=920000U PD=920000U
+M$7 synth_1 B synth_2 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=107250000000P PS=920000U PD=980000U
+M$8 Y A synth_1 VNB nfet_01v8 L=150000U W=650000U AS=107250000000P
++ AD=195000000000P PS=980000U PD=1900000U
+.ENDS sky130_fd_sc_hd__nand4_1
+
+.SUBCKT sky130_fd_sc_hd__and4_1 VPB D C B A VGND VPWR X VNB
+M$1 synth_1 A VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=73500000000P PS=1360000U PD=770000U
+M$2 VPWR B synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=73500000000P
++ AD=77700000000P PS=770000U PD=790000U
+M$3 synth_1 C VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=77700000000P
++ AD=58800000000P PS=790000U PD=700000U
+M$4 synth_1 D VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=312450000000P
++ AD=58800000000P PS=1680000U PD=700000U
+M$5 X synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=312450000000P
++ AD=260000000000P PS=1680000U PD=2520000U
+M$6 synth_4 A synth_1 VNB nfet_01v8 L=150000U W=420000U AS=109200000000P
++ AD=60900000000P PS=1360000U PD=710000U
+M$7 synth_2 B synth_4 VNB nfet_01v8 L=150000U W=420000U AS=60900000000P
++ AD=79800000000P PS=710000U PD=800000U
+M$8 synth_3 C synth_2 VNB nfet_01v8 L=150000U W=420000U AS=79800000000P
++ AD=69300000000P PS=800000U PD=750000U
+M$9 VGND D synth_3 VNB nfet_01v8 L=150000U W=420000U AS=69300000000P
++ AD=196275000000P PS=750000U PD=1330000U
+M$10 X synth_1 VGND VNB nfet_01v8 L=150000U W=650000U AS=196275000000P
++ AD=169000000000P PS=1330000U PD=1820000U
+.ENDS sky130_fd_sc_hd__and4_1
+
+.SUBCKT sky130_fd_sc_hd__nor4b_1 VPB C B A D_N VGND Y VPWR VNB
+M$1 synth_1 D_N VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=145750000000P
++ AD=109200000000P PS=1335000U PD=1360000U
+M$2 synth_4 synth_1 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=520000000000P
++ AD=135000000000P PS=3040000U PD=1270000U
+M$3 synth_3 C synth_4 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=165000000000P PS=1270000U PD=1330000U
+M$4 synth_2 B synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=135000000000P PS=1330000U PD=1270000U
+M$5 VPWR A synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=145750000000P PS=1270000U PD=1335000U
+M$6 Y synth_1 VGND VNB nfet_01v8 L=150000U W=650000U AS=182000000000P
++ AD=87750000000P PS=1860000U PD=920000U
+M$7 VGND C Y VNB nfet_01v8 L=150000U W=650000U AS=87750000000P AD=107250000000P
++ PS=920000U PD=980000U
+M$8 Y B VGND VNB nfet_01v8 L=150000U W=650000U AS=107250000000P AD=87750000000P
++ PS=980000U PD=920000U
+M$9 VGND A Y VNB nfet_01v8 L=150000U W=650000U AS=87750000000P AD=100250000000P
++ PS=920000U PD=985000U
+M$10 synth_1 D_N VGND VNB nfet_01v8 L=150000U W=420000U AS=100250000000P
++ AD=109200000000P PS=985000U PD=1360000U
+.ENDS sky130_fd_sc_hd__nor4b_1
+
+.SUBCKT sky130_fd_sc_hd__nor4_1 VPB D B A C VGND Y VPWR VNB
+M$1 synth_2 D Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=130000000000P PS=2520000U PD=1260000U
+M$2 synth_1 C synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=130000000000P
++ AD=190000000000P PS=1260000U PD=1380000U
+M$3 synth_3 B synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=190000000000P
++ AD=135000000000P PS=1380000U PD=1270000U
+M$4 VPWR A synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=260000000000P PS=1270000U PD=2520000U
+M$5 Y D VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=118625000000P PS=1820000U PD=1015000U
+M$6 VGND C Y VNB nfet_01v8 L=150000U W=650000U AS=118625000000P AD=89375000000P
++ PS=1015000U PD=925000U
+M$7 Y B VGND VNB nfet_01v8 L=150000U W=650000U AS=89375000000P AD=87750000000P
++ PS=925000U PD=920000U
+M$8 VGND A Y VNB nfet_01v8 L=150000U W=650000U AS=87750000000P AD=169000000000P
++ PS=920000U PD=1820000U
+.ENDS sky130_fd_sc_hd__nor4_1
+
+.SUBCKT sky130_fd_sc_hd__mux2_2 VGND X A0 A1 S VPWR VPB VNB
+M$1 X synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=2000000U AS=395000000000P
++ AD=312800000000P PS=3790000U PD=2685000U
+M$3 synth_5 synth_4 VPWR VPB pfet_01v8_hvt L=150000U W=640000U AS=177800000000P
++ AD=228800000000P PS=1415000U PD=1355000U
+M$4 synth_1 A1 synth_5 VPB pfet_01v8_hvt L=150000U W=640000U AS=228800000000P
++ AD=131200000000P PS=1355000U PD=1050000U
+M$5 synth_6 A0 synth_1 VPB pfet_01v8_hvt L=150000U W=640000U AS=131200000000P
++ AD=67200000000P PS=1050000U PD=850000U
+M$6 VPWR S synth_6 VPB pfet_01v8_hvt L=150000U W=640000U AS=67200000000P
++ AD=86400000000P PS=850000U PD=910000U
+M$7 synth_4 S VPWR VPB pfet_01v8_hvt L=150000U W=640000U AS=86400000000P
++ AD=172800000000P PS=910000U PD=1820000U
+M$8 synth_2 synth_4 VGND VNB nfet_01v8 L=150000U W=420000U AS=97000000000P
++ AD=68250000000P PS=975000U PD=745000U
+M$9 synth_1 A0 synth_2 VNB nfet_01v8 L=150000U W=420000U AS=68250000000P
++ AD=173250000000P PS=745000U PD=1245000U
+M$10 synth_3 A1 synth_1 VNB nfet_01v8 L=150000U W=420000U AS=173250000000P
++ AD=57750000000P PS=1245000U PD=695000U
+M$11 VGND S synth_3 VNB nfet_01v8 L=150000U W=420000U AS=57750000000P
++ AD=56700000000P PS=695000U PD=690000U
+M$12 synth_4 S VGND VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=113400000000P PS=690000U PD=1380000U
+M$13 X synth_1 VGND VNB nfet_01v8 L=150000U W=1300000U AS=256750000000P
++ AD=184750000000P PS=2740000U PD=1895000U
+.ENDS sky130_fd_sc_hd__mux2_2
+
+.SUBCKT sky130_fd_sc_hd__nand3_1 VPB A B C Y VPWR VGND VNB
+M$1 Y C VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$2 VPWR B Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=165000000000P PS=1270000U PD=1330000U
+M$3 Y A VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=260000000000P PS=1330000U PD=2520000U
+M$4 synth_2 C VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$5 synth_1 B synth_2 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=107250000000P PS=920000U PD=980000U
+M$6 Y A synth_1 VNB nfet_01v8 L=150000U W=650000U AS=107250000000P
++ AD=169000000000P PS=980000U PD=1820000U
+.ENDS sky130_fd_sc_hd__nand3_1
+
+.SUBCKT sky130_fd_sc_hd__dfrtp_1 VGND RESET_B Q CLK D VPWR VPB VNB
+M$1 Q synth_6 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=301200000000P
++ AD=260000000000P PS=2660000U PD=2520000U
+M$2 synth_11 synth_4 VPWR VPB pfet_01v8_hvt L=150000U W=840000U
++ AS=218400000000P AD=129150000000P PS=2200000U PD=1185000U
+M$3 synth_5 synth_1 synth_11 VPB pfet_01v8_hvt L=150000U W=420000U
++ AS=129150000000P AD=58800000000P PS=1185000U PD=700000U
+M$4 synth_13 synth_2 synth_5 VPB pfet_01v8_hvt L=150000U W=420000U
++ AS=58800000000P AD=56700000000P PS=700000U PD=690000U
+M$5 VPWR synth_6 synth_13 VPB pfet_01v8_hvt L=150000U W=420000U AS=56700000000P
++ AD=81900000000P PS=690000U PD=810000U
+M$6 synth_6 RESET_B VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=81900000000P
++ AD=56700000000P PS=810000U PD=690000U
+M$7 VPWR synth_5 synth_6 VPB pfet_01v8_hvt L=150000U W=420000U AS=56700000000P
++ AD=113400000000P PS=690000U PD=1380000U
+M$8 synth_3 D VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=65100000000P PS=1360000U PD=730000U
+M$9 synth_4 synth_2 synth_3 VPB pfet_01v8_hvt L=150000U W=420000U
++ AS=65100000000P AD=72450000000P PS=730000U PD=765000U
+M$10 synth_12 synth_1 synth_4 VPB pfet_01v8_hvt L=150000U W=420000U
++ AS=72450000000P AD=115500000000P PS=765000U PD=970000U
+M$11 VPWR synth_11 synth_12 VPB pfet_01v8_hvt L=150000U W=420000U
++ AS=115500000000P AD=70350000000P PS=970000U PD=755000U
+M$12 synth_12 RESET_B VPWR VPB pfet_01v8_hvt L=150000U W=420000U
++ AS=70350000000P AD=109200000000P PS=755000U PD=1360000U
+M$13 VPWR CLK synth_1 VPB pfet_01v8_hvt L=150000U W=640000U AS=166400000000P
++ AD=86400000000P PS=1800000U PD=910000U
+M$14 synth_2 synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=640000U AS=86400000000P
++ AD=166400000000P PS=910000U PD=1800000U
+M$15 Q synth_6 VGND VNB nfet_01v8 L=150000U W=650000U AS=208700000000P
++ AD=169000000000P PS=2020000U PD=1820000U
+M$16 VGND CLK synth_1 VNB nfet_01v8 L=150000U W=420000U AS=109200000000P
++ AD=56700000000P PS=1360000U PD=690000U
+M$17 synth_2 synth_1 VGND VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=109200000000P PS=690000U PD=1360000U
+M$18 synth_4 synth_1 synth_3 VNB nfet_01v8 L=150000U W=360000U AS=66000000000P
++ AD=59400000000P PS=745000U PD=690000U
+M$19 synth_9 synth_2 synth_4 VNB nfet_01v8 L=150000U W=360000U AS=59400000000P
++ AD=140100000000P PS=690000U PD=1100000U
+M$20 synth_5 synth_2 synth_11 VNB nfet_01v8 L=150000U W=360000U AS=99900000000P
++ AD=71100000000P PS=985000U PD=755000U
+M$21 synth_8 synth_1 synth_5 VNB nfet_01v8 L=150000U W=360000U AS=71100000000P
++ AD=66900000000P PS=755000U PD=750000U
+M$22 synth_3 D VGND VNB nfet_01v8 L=150000U W=420000U AS=220500000000P
++ AD=66000000000P PS=1890000U PD=745000U
+M$23 synth_10 synth_11 synth_9 VNB nfet_01v8 L=150000U W=420000U
++ AS=140100000000P AD=44100000000P PS=1100000U PD=630000U
+M$24 VGND RESET_B synth_10 VNB nfet_01v8 L=150000U W=420000U AS=44100000000P
++ AD=134600000000P PS=630000U PD=1150000U
+M$25 VGND synth_6 synth_8 VNB nfet_01v8 L=150000U W=420000U AS=66900000000P
++ AD=124950000000P PS=750000U PD=1015000U
+M$26 synth_7 RESET_B VGND VNB nfet_01v8 L=150000U W=420000U AS=124950000000P
++ AD=64050000000P PS=1015000U PD=725000U
+M$27 synth_6 synth_5 synth_7 VNB nfet_01v8 L=150000U W=420000U AS=64050000000P
++ AD=109200000000P PS=725000U PD=1360000U
+M$28 synth_11 synth_4 VGND VNB nfet_01v8 L=150000U W=640000U AS=134600000000P
++ AD=99900000000P PS=1150000U PD=985000U
+.ENDS sky130_fd_sc_hd__dfrtp_1
+
+.SUBCKT sky130_fd_sc_hd__clkdlybuf4s50_1 VPB A VGND VPWR X VNB
+M$1 synth_3 synth_2 VPWR VPB pfet_01v8_hvt L=500000U W=820000U AS=155750000000P
++ AD=217300000000P PS=1325000U PD=2170000U
+M$2 X synth_3 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=155750000000P
++ AD=355000000000P PS=1325000U PD=2710000U
+M$3 VPWR A synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=270000000000P
++ AD=170100000000P PS=2540000U PD=1360000U
+M$4 synth_2 synth_1 VPWR VPB pfet_01v8_hvt L=500000U W=820000U AS=170100000000P
++ AD=217300000000P PS=1360000U PD=2170000U
+M$5 X synth_3 VGND VNB nfet_01v8 L=150000U W=420000U AS=97000000000P
++ AD=149100000000P PS=975000U PD=1550000U
+M$6 VGND synth_2 synth_3 VNB nfet_01v8 L=500000U W=650000U AS=172250000000P
++ AD=97000000000P PS=1830000U PD=975000U
+M$7 VGND A synth_1 VNB nfet_01v8 L=150000U W=420000U AS=113400000000P
++ AD=104350000000P PS=1380000U PD=1010000U
+M$8 synth_2 synth_1 VGND VNB nfet_01v8 L=500000U W=650000U AS=104350000000P
++ AD=169000000000P PS=1010000U PD=1820000U
+.ENDS sky130_fd_sc_hd__clkdlybuf4s50_1
+
+.SUBCKT sky130_fd_sc_hd__clkbuf_16 VGND A X VPWR VPB VNB
+M$1 synth_1 A VPWR VPB pfet_01v8_hvt L=150000U W=4000000U AS=685000000000P
++ AD=560000000000P PS=6370000U PD=5120000U
+M$5 X synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=16000000U AS=2.2375e+12P
++ AD=2.3625e+12P PS=20475000U PD=21725000U
+M$21 synth_1 A VGND VNB nfet_01v8 L=150000U W=1680000U AS=287700000000P
++ AD=235200000000P PS=3470000U PD=2800000U
+M$25 X synth_1 VGND VNB nfet_01v8 L=150000U W=6720000U AS=939750000000P
++ AD=992250000000P PS=11195000U PD=11865000U
+.ENDS sky130_fd_sc_hd__clkbuf_16
+
+.SUBCKT sky130_fd_sc_hd__ha_1 VGND SUM COUT A VPWR B VPB VNB
+M$1 VPWR synth_1 SUM VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=236050000000P PS=2520000U PD=1765000U
+M$2 synth_1 synth_3 VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=236050000000P
++ AD=56700000000P PS=1765000U PD=690000U
+M$3 synth_5 B synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=56700000000P
++ AD=84000000000P PS=690000U PD=820000U
+M$4 VPWR A synth_5 VPB pfet_01v8_hvt L=150000U W=420000U AS=84000000000P
++ AD=149100000000P PS=820000U PD=1130000U
+M$5 synth_3 B VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=149100000000P
++ AD=60900000000P PS=1130000U PD=710000U
+M$6 synth_3 A VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=140750000000P
++ AD=60900000000P PS=1325000U PD=710000U
+M$7 COUT synth_3 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=140750000000P
++ AD=260000000000P PS=1325000U PD=2520000U
+M$8 synth_4 B synth_3 VNB nfet_01v8 L=150000U W=420000U AS=109200000000P
++ AD=44100000000P PS=1360000U PD=630000U
+M$9 VGND A synth_4 VNB nfet_01v8 L=150000U W=420000U AS=44100000000P
++ AD=97000000000P PS=630000U PD=975000U
+M$10 COUT synth_3 VGND VNB nfet_01v8 L=150000U W=650000U AS=97000000000P
++ AD=169000000000P PS=975000U PD=1820000U
+M$11 synth_2 synth_3 synth_1 VNB nfet_01v8 L=150000U W=420000U AS=109200000000P
++ AD=56700000000P PS=1360000U PD=690000U
+M$12 VGND B synth_2 VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=56700000000P PS=690000U PD=690000U
+M$13 synth_2 A VGND VNB nfet_01v8 L=150000U W=420000U AS=56700000000P
++ AD=109200000000P PS=690000U PD=1360000U
+M$14 VGND synth_1 SUM VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=169000000000P PS=1820000U PD=1820000U
+.ENDS sky130_fd_sc_hd__ha_1
+
+.SUBCKT sky130_fd_sc_hd__a21bo_1 VGND B1_N X A1 A2 VPWR VPB VNB
+M$1 synth_4 synth_1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U
++ AS=265000000000P AD=135000000000P PS=2530000U PD=1270000U
+M$2 VPWR A1 synth_4 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=140000000000P PS=1270000U PD=1280000U
+M$3 synth_4 A2 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=140000000000P
++ AD=265000000000P PS=1280000U PD=2530000U
+M$4 X synth_2 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=260000000000P PS=2520000U PD=2520000U
+M$5 VPWR B1_N synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=109200000000P PS=1360000U PD=1360000U
+M$6 VGND B1_N synth_1 VNB nfet_01v8 L=150000U W=420000U AS=111300000000P
++ AD=135900000000P PS=1370000U PD=1100000U
+M$7 synth_2 synth_1 VGND VNB nfet_01v8 L=150000U W=650000U AS=135900000000P
++ AD=87750000000P PS=1100000U PD=920000U
+M$8 synth_3 A1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=91000000000P PS=920000U PD=930000U
+M$9 VGND A2 synth_3 VNB nfet_01v8 L=150000U W=650000U AS=91000000000P
++ AD=258375000000P PS=930000U PD=1445000U
+M$10 X synth_2 VGND VNB nfet_01v8 L=150000U W=650000U AS=258375000000P
++ AD=169000000000P PS=1445000U PD=1820000U
+.ENDS sky130_fd_sc_hd__a21bo_1
+
+.SUBCKT sky130_fd_sc_hd__xor2_1 VPB B A VPWR X VGND VNB
+M$1 X synth_1 synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=300000000000P PS=2520000U PD=2600000U
+M$2 synth_3 B synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$3 VPWR A synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=135000000000P PS=1270000U PD=1270000U
+M$4 synth_2 A VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=135000000000P PS=1270000U PD=1270000U
+M$5 VPWR B synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=260000000000P PS=1270000U PD=2520000U
+M$6 synth_1 B VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$7 VGND A synth_1 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=87750000000P PS=920000U PD=920000U
+M$8 synth_4 A VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=87750000000P PS=920000U PD=920000U
+M$9 X B synth_4 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=250250000000P PS=920000U PD=1420000U
+M$10 VGND synth_1 X VNB nfet_01v8 L=150000U W=650000U AS=250250000000P
++ AD=208000000000P PS=1420000U PD=1940000U
+.ENDS sky130_fd_sc_hd__xor2_1
+
+.SUBCKT sky130_fd_sc_hd__o21bai_1 VPB B1_N A1 A2 VPWR VGND Y VNB
+M$1 synth_1 B1_N VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=178250000000P
++ AD=109200000000P PS=1400000U PD=1360000U
+M$2 Y synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=178250000000P
++ AD=152500000000P PS=1400000U PD=1305000U
+M$3 synth_3 A2 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=152500000000P
++ AD=127500000000P PS=1305000U PD=1255000U
+M$4 VPWR A1 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=127500000000P
++ AD=280000000000P PS=1255000U PD=2560000U
+M$5 synth_2 synth_1 Y VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=100750000000P PS=1820000U PD=960000U
+M$6 VGND A2 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=100750000000P
++ AD=87750000000P PS=960000U PD=920000U
+M$7 synth_2 A1 VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+M$8 synth_1 B1_N VGND VNB nfet_01v8 L=150000U W=420000U AS=109200000000P
++ AD=109200000000P PS=1360000U PD=1360000U
+.ENDS sky130_fd_sc_hd__o21bai_1
+
+.SUBCKT sky130_fd_sc_hd__inv_6 VPB A Y VPWR VGND VNB
+M$1 Y A VPWR VPB pfet_01v8_hvt L=150000U W=6000000U AS=1.105e+12P
++ AD=945000000000P PS=9210000U PD=8890000U
+M$7 Y A VGND VNB nfet_01v8 L=150000U W=3900000U AS=685750000000P
++ AD=614250000000P PS=6660000U PD=6440000U
+.ENDS sky130_fd_sc_hd__inv_6
+
+.SUBCKT sky130_fd_sc_hd__o22a_1 VPB B1 B2 A2 A1 X VGND VPWR VNB
+M$1 VPWR synth_1 X VPB pfet_01v8_hvt L=150000U W=1000000U AS=280000000000P
++ AD=372500000000P PS=2560000U PD=1745000U
+M$2 synth_4 B1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=372500000000P
++ AD=117500000000P PS=1745000U PD=1235000U
+M$3 synth_1 B2 synth_4 VPB pfet_01v8_hvt L=150000U W=1000000U AS=117500000000P
++ AD=235000000000P PS=1235000U PD=1470000U
+M$4 synth_3 A2 synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=235000000000P
++ AD=105000000000P PS=1470000U PD=1210000U
+M$5 VPWR A1 synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=105000000000P
++ AD=260000000000P PS=1210000U PD=2520000U
+M$6 synth_1 B1 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$7 synth_2 B2 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=113750000000P PS=920000U PD=1000000U
+M$8 VGND A2 synth_2 VNB nfet_01v8 L=150000U W=650000U AS=113750000000P
++ AD=87750000000P PS=1000000U PD=920000U
+M$9 synth_2 A1 VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+M$10 VGND synth_1 X VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=169000000000P PS=1820000U PD=1820000U
+.ENDS sky130_fd_sc_hd__o22a_1
+
+.SUBCKT sky130_fd_sc_hd__nor2_1 VPB A B Y VGND VPWR VNB
+M$1 synth_1 B Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=105000000000P PS=2520000U PD=1210000U
+M$2 VPWR A synth_1 VPB pfet_01v8_hvt L=150000U W=1000000U AS=105000000000P
++ AD=260000000000P PS=1210000U PD=2520000U
+M$3 Y B VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P AD=87750000000P
++ PS=1820000U PD=920000U
+M$4 VGND A Y VNB nfet_01v8 L=150000U W=650000U AS=87750000000P AD=169000000000P
++ PS=920000U PD=1820000U
+.ENDS sky130_fd_sc_hd__nor2_1
+
+.SUBCKT sky130_fd_sc_hd__xnor2_1 VPB B A Y VPWR VGND VNB
+M$1 synth_2 B VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=300000000000P
++ AD=135000000000P PS=2600000U PD=1270000U
+M$2 VPWR A synth_2 VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=365000000000P PS=1270000U PD=1730000U
+M$3 synth_3 A VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=365000000000P
++ AD=105000000000P PS=1730000U PD=1210000U
+M$4 Y B synth_3 VPB pfet_01v8_hvt L=150000U W=1000000U AS=105000000000P
++ AD=165000000000P PS=1210000U PD=1330000U
+M$5 VPWR synth_2 Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=165000000000P
++ AD=360000000000P PS=1330000U PD=2720000U
+M$6 synth_1 B VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$7 Y synth_2 synth_1 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=195000000000P PS=920000U PD=1900000U
+M$8 synth_4 B synth_2 VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=68250000000P PS=1820000U PD=860000U
+M$9 VGND A synth_4 VNB nfet_01v8 L=150000U W=650000U AS=68250000000P
++ AD=87750000000P PS=860000U PD=920000U
+M$10 synth_1 A VGND VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+.ENDS sky130_fd_sc_hd__xnor2_1
+
+.SUBCKT sky130_fd_sc_hd__nand2_1 VPB A B Y VPWR VGND VNB
+M$1 Y B VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=260000000000P
++ AD=135000000000P PS=2520000U PD=1270000U
+M$2 VPWR A Y VPB pfet_01v8_hvt L=150000U W=1000000U AS=135000000000P
++ AD=260000000000P PS=1270000U PD=2520000U
+M$3 synth_1 B VGND VNB nfet_01v8 L=150000U W=650000U AS=169000000000P
++ AD=87750000000P PS=1820000U PD=920000U
+M$4 Y A synth_1 VNB nfet_01v8 L=150000U W=650000U AS=87750000000P
++ AD=169000000000P PS=920000U PD=1820000U
+.ENDS sky130_fd_sc_hd__nand2_1
+
+.SUBCKT sky130_fd_sc_hd__and3_1 VPB C A B VGND VPWR X VNB
+M$1 VPWR A synth_1 VPB pfet_01v8_hvt L=150000U W=420000U AS=109200000000P
++ AD=56700000000P PS=1360000U PD=690000U
+M$2 synth_1 B VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=56700000000P
++ AD=66150000000P PS=690000U PD=735000U
+M$3 synth_1 C VPWR VPB pfet_01v8_hvt L=150000U W=420000U AS=142225000000P
++ AD=66150000000P PS=1335000U PD=735000U
+M$4 X synth_1 VPWR VPB pfet_01v8_hvt L=150000U W=1000000U AS=142225000000P
++ AD=260000000000P PS=1335000U PD=2520000U
+M$5 synth_3 A synth_1 VNB nfet_01v8 L=150000U W=420000U AS=109200000000P
++ AD=44100000000P PS=1360000U PD=630000U
+M$6 synth_2 B synth_3 VNB nfet_01v8 L=150000U W=420000U AS=44100000000P
++ AD=44100000000P PS=630000U PD=630000U
+M$7 VGND C synth_2 VNB nfet_01v8 L=150000U W=420000U AS=44100000000P
++ AD=131650000000P PS=630000U PD=1140000U
+M$8 X synth_1 VGND VNB nfet_01v8 L=150000U W=650000U AS=131650000000P
++ AD=169000000000P PS=1140000U PD=1820000U
+.ENDS sky130_fd_sc_hd__and3_1

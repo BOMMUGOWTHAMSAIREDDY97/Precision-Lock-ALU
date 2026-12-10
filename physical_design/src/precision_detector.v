@@ -1,7 +1,10 @@
+`timescale 1ns/1ps
 
 module precision_detector (
+    /* verilator lint_off UNUSEDSIGNAL */
     input  signed [15:0] operand_a,
     input  signed [15:0] operand_b,
+    /* verilator lint_on UNUSEDSIGNAL */
     output wire precision_8_candidate
 );
 

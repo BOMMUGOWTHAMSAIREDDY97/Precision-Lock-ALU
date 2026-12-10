@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 
 module precision_lock_alu (
     input  signed [15:0] operand_a,
@@ -8,7 +9,7 @@ module precision_lock_alu (
     output reg               precision_mode
 );
 
-    reg signed [16:0] full_result;
+    reg signed [15:0] full_result;
     reg signed [8:0]  reduced_result;
 
     wire a_fits_8;
@@ -24,7 +25,7 @@ module precision_lock_alu (
 
         result = 16'sd0;
         precision_mode = 1'b0;
-        full_result = 17'sd0;
+        full_result = 16'sd0;
         reduced_result = 9'sd0;
 
         case (operation)
@@ -45,7 +46,7 @@ module precision_lock_alu (
                     precision_mode = 1'b1;
 
                 end else begin
-                    result = full_result[15:0];
+                    result = full_result;
                     precision_mode = 1'b0;
                 end
             end
@@ -66,7 +67,7 @@ module precision_lock_alu (
                     precision_mode = 1'b1;
 
                 end else begin
-                    result = full_result[15:0];
+                    result = full_result;
                     precision_mode = 1'b0;
                 end
             end

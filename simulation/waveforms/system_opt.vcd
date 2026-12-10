@@ -1,5 +1,5 @@
 $date
-	Sun Nov  8 04:03:43 2026
+	Thu Dec 10 13:15:53 2026
 $end
 $version
 	Icarus Verilog
@@ -44,7 +44,7 @@ $var wire 1 : operands_fit_8 $end
 $var wire 2 ; operation [1:0] $end
 $var wire 1 < b_fits_8 $end
 $var wire 1 = a_fits_8 $end
-$var reg 17 > full_result [16:0] $end
+$var reg 16 > full_result [15:0] $end
 $var reg 1 $ precision_mode $end
 $var reg 9 ? reduced_result [8:0] $end
 $var reg 16 @ result [15:0] $end

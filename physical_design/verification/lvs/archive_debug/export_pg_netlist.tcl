@@ -1,0 +1,2 @@
+write_verilog -include_pwr_gnd /home/bommugowthamsaireddy/Precision_Lock_ALU/physical_design/verification/lvs/precision_lock_system_opt_pg.v
+exit

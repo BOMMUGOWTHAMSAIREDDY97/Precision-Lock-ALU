@@ -1,10 +1,11 @@
+read_liberty -lib ~/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
 read_verilog rtl/conventional_16bit_alu.v
 
 hierarchy -check -top conventional_16bit_alu
 
 synth -top conventional_16bit_alu -noabc
 
-abc -liberty ~/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+abc -liberty ~/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -dont_use *lpflow* -dont_use *probe*
 
 clean
 check

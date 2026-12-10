@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 
 module precision_lock_system (
     input wire clk,

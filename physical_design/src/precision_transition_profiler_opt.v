@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 
 module precision_transition_profiler_opt (
     input wire clk,

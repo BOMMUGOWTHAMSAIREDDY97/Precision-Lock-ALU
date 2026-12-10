@@ -1,0 +1,4 @@
+read_verilog -lib physical_design/verification/lvs/sky130_used_cell_stubs.v
+read_verilog physical_design/verification/lvs/precision_lock_system_opt_pg.v
+hierarchy -check -top precision_lock_system_opt
+write_json physical_design/verification/lvs/precision_lock_system_opt.json
