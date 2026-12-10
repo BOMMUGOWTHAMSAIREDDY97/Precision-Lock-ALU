@@ -29,6 +29,8 @@ A complete RTL-to-GDSII VLSI project implementing a signed 16-bit arithmetic dat
 - **Output**: `precision_8_candidate`
 - **Behavior**: Asserts `precision_8_candidate` combinationally when both `operand_a` and `operand_b` are sign-extended 8-bit integers (`[-128, 127]`).
 
+![Precision Detector Schematic](docs/precision_detector.png)
+
 ### 2. Precision-Lock ALU (`precision_lock_alu`)
 - **Source**: [`rtl/precision_lock_alu.v`](rtl/precision_lock_alu.v)
 - **Inputs**: `operand_a [15:0]`, `operand_b [15:0]` (signed), `operation [1:0]`
