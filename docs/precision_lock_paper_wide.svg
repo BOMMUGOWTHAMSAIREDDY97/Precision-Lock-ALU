@@ -19,6 +19,7 @@
   .splitjoinBody {
     fill:#000;
   }</style>
+  <rect x="-25" y="-10" width="760" height="470" fill="#ffffff" stroke="none" style="fill:#ffffff;stroke:none"/>
   <g s:type="generic" transform="translate(156,132)" s:width="30" s:height="40" id="cell_alu">
     <text x="15" y="-4" class="nodelabel cell_alu" s:attribute="ref">precision_lock_alu</text>
     <rect width="30" height="60" s:generic="body" class="cell_alu"/>

@@ -19,6 +19,7 @@
   .splitjoinBody {
     fill:#000;
   }</style>
+  <rect x="0" y="0" width="100%" height="100%" fill="#ffffff" stroke="none" style="fill:#ffffff;stroke:none"/>
   <g s:type="and" transform="translate(4426.333333333333,15571)" s:width="30" s:height="25" id="cell__1000_">
     <s:alias val="$and"/>
     <s:alias val="$logic_and"/>

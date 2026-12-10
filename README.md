@@ -21,8 +21,6 @@ A complete RTL-to-GDSII VLSI project implementing a signed 16-bit arithmetic dat
 
 ## Architecture
 
-![Precision-Lock System Top-Level Diagram](docs/precision_lock_paper_wide.svg)
-
 ### 1. Precision Detector (`precision_detector`)
 - **Source**: [`rtl/precision_detector.v`](rtl/precision_detector.v)
 - **Inputs**: `operand_a [15:0]`, `operand_b [15:0]` (signed)
